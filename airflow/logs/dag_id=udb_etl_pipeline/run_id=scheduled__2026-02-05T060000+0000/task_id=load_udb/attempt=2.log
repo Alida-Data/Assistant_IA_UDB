@@ -1,0 +1,48 @@
+[2026-02-06T09:50:10.801+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-02-06T09:50:10.851+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-02-05T06:00:00+00:00 [queued]>
+[2026-02-06T09:50:10.863+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-02-05T06:00:00+00:00 [queued]>
+[2026-02-06T09:50:10.873+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 2
+[2026-02-06T09:50:10.891+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): load_udb> on 2026-02-05 06:00:00+00:00
+[2026-02-06T09:50:10.904+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=240) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-02-06T09:50:10.901+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'load_udb', 'scheduled__2026-02-05T06:00:00+00:00', '--job-id', '24', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmpfmlpv38v']
+[2026-02-06T09:50:10.906+0000] {standard_task_runner.py:64} INFO - Started process 241 to run task
+[2026-02-06T09:50:10.906+0000] {standard_task_runner.py:91} INFO - Job 24: Subtask load_udb
+[2026-02-06T09:50:10.967+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-02-05T06:00:00+00:00 [running]> on host 45b5fbad2063
+[2026-02-06T09:50:11.067+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='load_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-02-05T06:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-02-05T06:00:00+00:00'
+[2026-02-06T09:50:11.068+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-02-06T09:50:11.089+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-02-06T09:50:11.091+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/load/load_udb.py']
+[2026-02-06T09:50:11.100+0000] {subprocess.py:86} INFO - Output:
+[2026-02-06T09:50:11.574+0000] {subprocess.py:93} INFO - ❌ Erreur : connection to server at "localhost" (::1), port 5433 failed: Connection refused
+[2026-02-06T09:50:11.575+0000] {subprocess.py:93} INFO - 	Is the server running on that host and accepting TCP/IP connections?
+[2026-02-06T09:50:11.575+0000] {subprocess.py:93} INFO - connection to server at "localhost" (127.0.0.1), port 5433 failed: Connection refused
+[2026-02-06T09:50:11.575+0000] {subprocess.py:93} INFO - 	Is the server running on that host and accepting TCP/IP connections?
+[2026-02-06T09:50:11.576+0000] {subprocess.py:93} INFO - 
+[2026-02-06T09:50:11.576+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-02-06T09:50:11.577+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 58, in <module>
+[2026-02-06T09:50:11.577+0000] {subprocess.py:93} INFO -     load_to_postgres()
+[2026-02-06T09:50:11.578+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 53, in load_to_postgres
+[2026-02-06T09:50:11.579+0000] {subprocess.py:93} INFO -     if conn:
+[2026-02-06T09:50:11.579+0000] {subprocess.py:93} INFO -        ^^^^
+[2026-02-06T09:50:11.580+0000] {subprocess.py:93} INFO - UnboundLocalError: cannot access local variable 'conn' where it is not associated with a value
+[2026-02-06T09:50:11.593+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-02-06T09:50:11.594+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-02-06T09:50:11.604+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-02-06T09:50:11.609+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=udb_etl_pipeline, task_id=load_udb, run_id=scheduled__2026-02-05T06:00:00+00:00, execution_date=20260205T060000, start_date=20260206T095010, end_date=20260206T095011
+[2026-02-06T09:50:11.623+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 24 for task load_udb (Bash command failed. The command returned a non-zero exit code 1.; 241)
+[2026-02-06T09:50:11.643+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-02-06T09:50:11.660+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-02-06T09:50:11.662+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
