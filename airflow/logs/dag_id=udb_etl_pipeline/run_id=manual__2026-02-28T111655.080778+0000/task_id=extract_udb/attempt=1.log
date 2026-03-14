@@ -1,0 +1,2 @@
+[2026-02-28T11:12:46.247+0000] {taskinstance.py:1946} INFO - Dependencies not met for <TaskInstance: udb_etl_pipeline.extract_udb manual__2026-02-28T11:16:55.080778+00:00 [queued]>, dependency 'Execution Date' FAILED: Execution date 2026-02-28T11:16:55.080778+00:00 is in the future (the current date is 2026-02-28T11:12:46.247853+00:00).
+[2026-02-28T11:12:46.256+0000] {local_task_job_runner.py:160} INFO - Task is not able to be run

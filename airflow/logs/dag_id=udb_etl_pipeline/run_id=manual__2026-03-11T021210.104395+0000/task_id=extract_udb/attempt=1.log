@@ -1,0 +1,37 @@
+[2026-03-11T02:12:11.195+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-11T02:12:11.323+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.extract_udb manual__2026-03-11T02:12:10.104395+00:00 [queued]>
+[2026-03-11T02:12:11.336+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.extract_udb manual__2026-03-11T02:12:10.104395+00:00 [queued]>
+[2026-03-11T02:12:11.346+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-11T02:12:11.369+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): extract_udb> on 2026-03-11 02:12:10.104395+00:00
+[2026-03-11T02:12:11.381+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'extract_udb', 'manual__2026-03-11T02:12:10.104395+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmppsed6__y']
+[2026-03-11T02:12:11.389+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=174) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-11T02:12:11.390+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask extract_udb
+[2026-03-11T02:12:11.390+0000] {standard_task_runner.py:64} INFO - Started process 176 to run task
+[2026-03-11T02:12:11.502+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.extract_udb manual__2026-03-11T02:12:10.104395+00:00 [running]> on host 750836adfe3a
+[2026-03-11T02:12:11.660+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='extract_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-11T02:12:10.104395+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-11T02:12:10.104395+00:00'
+[2026-03-11T02:12:11.662+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-11T02:12:11.708+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-11T02:12:11.710+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/extract/extract_udb.py']
+[2026-03-11T02:12:11.723+0000] {subprocess.py:86} INFO - Output:
+[2026-03-11T02:15:56.659+0000] {subprocess.py:93} INFO - Scraping: https://www.udb.sn
+[2026-03-11T02:15:56.667+0000] {subprocess.py:93} INFO - Status: 200
+[2026-03-11T02:15:56.670+0000] {subprocess.py:93} INFO - Textes extraits sur cette page: 1
+[2026-03-11T02:15:56.673+0000] {subprocess.py:93} INFO - Scraping: https://www.udb.sn/formations
+[2026-03-11T02:15:56.676+0000] {subprocess.py:93} INFO - Status: 504
+[2026-03-11T02:15:56.679+0000] {subprocess.py:93} INFO - Textes extraits sur cette page: 2
+[2026-03-11T02:15:56.682+0000] {subprocess.py:93} INFO - Scraping: https://www.udb.sn/admission
+[2026-03-11T02:15:56.685+0000] {subprocess.py:93} INFO - Status: 504
+[2026-03-11T02:15:56.688+0000] {subprocess.py:93} INFO - Textes extraits sur cette page: 2
+[2026-03-11T02:15:56.691+0000] {subprocess.py:93} INFO - Scraping: https://www.udb.sn/recherche
+[2026-03-11T02:15:56.693+0000] {subprocess.py:93} INFO - Status: 200
+[2026-03-11T02:15:56.696+0000] {subprocess.py:93} INFO - Textes extraits sur cette page: 1
+[2026-03-11T02:15:56.700+0000] {subprocess.py:93} INFO - 2 textes uniques sauvegardés dans /opt/***/data/raw_udb.html
+[2026-03-11T02:15:56.704+0000] {subprocess.py:93} INFO - BASE_DIR = /opt/***
+[2026-03-11T02:15:56.707+0000] {subprocess.py:93} INFO - DATA_DIR = /opt/***/data
+[2026-03-11T02:15:56.709+0000] {subprocess.py:93} INFO - OUTPUT_FILE = /opt/***/data/raw_udb.html
+[2026-03-11T02:15:56.861+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-11T02:15:56.865+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-11T02:15:56.947+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=udb_etl_pipeline, task_id=extract_udb, run_id=manual__2026-03-11T02:12:10.104395+00:00, execution_date=20260311T021210, start_date=20260311T021211, end_date=20260311T021556
+[2026-03-11T02:15:57.019+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-03-11T02:15:57.097+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-11T02:15:57.101+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

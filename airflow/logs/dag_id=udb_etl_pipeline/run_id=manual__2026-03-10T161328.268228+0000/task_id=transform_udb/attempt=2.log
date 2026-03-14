@@ -1,0 +1,44 @@
+[2026-03-10T16:19:03.032+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-10T16:19:03.077+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb manual__2026-03-10T16:13:28.268228+00:00 [queued]>
+[2026-03-10T16:19:03.087+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb manual__2026-03-10T16:13:28.268228+00:00 [queued]>
+[2026-03-10T16:19:03.093+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 2
+[2026-03-10T16:19:03.108+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): transform_udb> on 2026-03-10 16:13:28.268228+00:00
+[2026-03-10T16:19:03.115+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'transform_udb', 'manual__2026-03-10T16:13:28.268228+00:00', '--job-id', '22', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmpxtt6colt']
+[2026-03-10T16:19:03.120+0000] {standard_task_runner.py:91} INFO - Job 22: Subtask transform_udb
+[2026-03-10T16:19:03.120+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=395) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-10T16:19:03.121+0000] {standard_task_runner.py:64} INFO - Started process 396 to run task
+[2026-03-10T16:19:03.189+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.transform_udb manual__2026-03-10T16:13:28.268228+00:00 [running]> on host b550739ca60b
+[2026-03-10T16:19:03.302+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='transform_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-10T16:13:28.268228+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-10T16:13:28.268228+00:00'
+[2026-03-10T16:19:03.303+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-10T16:19:03.320+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-10T16:19:03.321+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/transformation/transform_udb.py']
+[2026-03-10T16:19:03.330+0000] {subprocess.py:86} INFO - Output:
+[2026-03-10T16:19:03.510+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-10T16:19:03.510+0000] {subprocess.py:93} INFO -   File "/opt/***/src/transformation/transform_udb.py", line 34, in <module>
+[2026-03-10T16:19:03.513+0000] {subprocess.py:93} INFO -     transform()
+[2026-03-10T16:19:03.513+0000] {subprocess.py:93} INFO -     ^^^^^^^^^^^
+[2026-03-10T16:19:03.514+0000] {subprocess.py:93} INFO -   File "/opt/***/src/transformation/transform_udb.py", line 23, in transform
+[2026-03-10T16:19:03.516+0000] {subprocess.py:93} INFO -     text = text.strip()
+[2026-03-10T16:19:03.516+0000] {subprocess.py:93} INFO -            ^^^^^^^^^^
+[2026-03-10T16:19:03.517+0000] {subprocess.py:93} INFO - AttributeError: 'dict' object has no attribute 'strip'
+[2026-03-10T16:19:03.521+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-03-10T16:19:03.522+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-10T16:19:03.536+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-03-10T16:19:03.540+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=udb_etl_pipeline, task_id=transform_udb, run_id=manual__2026-03-10T16:13:28.268228+00:00, execution_date=20260310T161328, start_date=20260310T161903, end_date=20260310T161903
+[2026-03-10T16:19:03.561+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 22 for task transform_udb (Bash command failed. The command returned a non-zero exit code 1.; 396)
+[2026-03-10T16:19:03.577+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-03-10T16:19:03.604+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-10T16:19:03.610+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

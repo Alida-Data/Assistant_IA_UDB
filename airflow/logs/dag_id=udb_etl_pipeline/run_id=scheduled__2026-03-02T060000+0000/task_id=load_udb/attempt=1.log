@@ -1,0 +1,38 @@
+[2026-03-03T16:32:50.220+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-03T16:32:50.267+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-02T06:00:00+00:00 [queued]>
+[2026-03-03T16:32:50.278+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-02T06:00:00+00:00 [queued]>
+[2026-03-03T16:32:50.279+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-03T16:32:50.295+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): load_udb> on 2026-03-02 06:00:00+00:00
+[2026-03-03T16:32:50.304+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=307) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-03T16:32:50.303+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'load_udb', 'scheduled__2026-03-02T06:00:00+00:00', '--job-id', '20', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmpbm02zemx']
+[2026-03-03T16:32:50.306+0000] {standard_task_runner.py:64} INFO - Started process 308 to run task
+[2026-03-03T16:32:50.306+0000] {standard_task_runner.py:91} INFO - Job 20: Subtask load_udb
+[2026-03-03T16:32:50.330+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/settings.py:195 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2026-03-03T16:32:50.387+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-02T06:00:00+00:00 [running]> on host 0b0ccf7e9d72
+[2026-03-03T16:32:50.555+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='load_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-02T06:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-02T06:00:00+00:00'
+[2026-03-03T16:32:50.557+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-03T16:32:50.581+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-03T16:32:50.583+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/load/load_udb.py']
+[2026-03-03T16:32:50.596+0000] {subprocess.py:86} INFO - Output:
+[2026-03-03T16:32:50.680+0000] {subprocess.py:93} INFO - python: can't open file '/opt/***/src/load/load_udb.py': [Errno 2] No such file or directory
+[2026-03-03T16:32:50.684+0000] {subprocess.py:97} INFO - Command exited with return code 2
+[2026-03-03T16:32:50.686+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-03T16:32:50.706+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 2.
+[2026-03-03T16:32:50.710+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=udb_etl_pipeline, task_id=load_udb, run_id=scheduled__2026-03-02T06:00:00+00:00, execution_date=20260302T060000, start_date=20260303T163250, end_date=20260303T163250
+[2026-03-03T16:32:50.726+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 20 for task load_udb (Bash command failed. The command returned a non-zero exit code 2.; 308)
+[2026-03-03T16:32:50.763+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-03-03T16:32:50.793+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-03T16:32:50.798+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,25 @@
+[2026-03-11T02:15:59.295+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-11T02:15:59.355+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb manual__2026-03-11T02:12:10.104395+00:00 [queued]>
+[2026-03-11T02:15:59.371+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb manual__2026-03-11T02:12:10.104395+00:00 [queued]>
+[2026-03-11T02:15:59.372+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-11T02:15:59.395+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): load_udb> on 2026-03-11 02:12:10.104395+00:00
+[2026-03-11T02:15:59.414+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'load_udb', 'manual__2026-03-11T02:12:10.104395+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmpx8bxbln6']
+[2026-03-11T02:15:59.424+0000] {standard_task_runner.py:91} INFO - Job 7: Subtask load_udb
+[2026-03-11T02:15:59.425+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=222) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-11T02:15:59.428+0000] {standard_task_runner.py:64} INFO - Started process 224 to run task
+[2026-03-11T02:15:59.546+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.load_udb manual__2026-03-11T02:12:10.104395+00:00 [running]> on host 750836adfe3a
+[2026-03-11T02:15:59.740+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='load_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-11T02:12:10.104395+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-11T02:12:10.104395+00:00'
+[2026-03-11T02:15:59.741+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-11T02:15:59.767+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-11T02:15:59.770+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/load/load_udb.py']
+[2026-03-11T02:15:59.785+0000] {subprocess.py:86} INFO - Output:
+[2026-03-11T02:16:00.263+0000] {subprocess.py:93} INFO - 🧹 Nettoyage des tables existantes...
+[2026-03-11T02:16:00.264+0000] {subprocess.py:93} INFO - ✅ 1 lignes insérées dans raw_udb
+[2026-03-11T02:16:00.265+0000] {subprocess.py:93} INFO - ✅ 1 lignes insérées dans clean_udb
+[2026-03-11T02:16:00.267+0000] {subprocess.py:93} INFO - 🚀 Données chargées avec succès dans PostgreSQL !
+[2026-03-11T02:16:00.287+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-11T02:16:00.289+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-11T02:16:00.375+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=udb_etl_pipeline, task_id=load_udb, run_id=manual__2026-03-11T02:12:10.104395+00:00, execution_date=20260311T021210, start_date=20260311T021559, end_date=20260311T021600
+[2026-03-11T02:16:00.453+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-03-11T02:16:00.506+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-11T02:16:00.509+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

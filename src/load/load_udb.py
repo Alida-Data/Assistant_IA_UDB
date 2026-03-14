@@ -1,59 +1,77 @@
-import json
 import psycopg2
+import json
 from pathlib import Path
-import os
-from dotenv import load_dotenv
 
-load_dotenv()
+# Configuration des chemins pour Docker
+DATA_DIR = Path("/opt/airflow/data")
+raw_file = DATA_DIR / "raw_udb.json"
+clean_file = DATA_DIR / "clean_udb.json"
 
-BASE_DIR = Path(__file__).resolve().parents[2]
-DATA_DIR = BASE_DIR / "data"
-
-def load_to_postgres():
-
-    file_path = DATA_DIR / "clean_udb.json"
-
-    with open(file_path, "r", encoding="utf-8") as f:
-        data = json.load(f)
-
+def run_load():
     conn = None
-    cursor = None
-
     try:
+        # Connexion à PostgreSQL
         conn = psycopg2.connect(
-            host=os.getenv("POSTGRES_HOST", "postgres"),
-            port=os.getenv("POSTGRES_PORT", "5432"),  # 
-            database=os.getenv("POSTGRES_DB"),
-            user=os.getenv("POSTGRES_USER"),
-            password=os.getenv("POSTGRES_PASSWORD")
+            host="postgres",
+            port="5432",
+            dbname="airflow",
+            user="airflow",
+            password="airflow"
         )
+        cur = conn.cursor()
 
-        cursor = conn.cursor()
-
-        cursor.execute("""
-            CREATE TABLE IF NOT EXISTS udb_content (
-                id SERIAL PRIMARY KEY,
-                content TEXT
-            );
+        # 1. Création des tables si elles n'existent pas
+        cur.execute("""
+        CREATE TABLE IF NOT EXISTS raw_udb (
+            id SERIAL PRIMARY KEY,
+            content TEXT
+        )
         """)
 
-        for text in data:
-            cursor.execute(
-                "INSERT INTO udb_content (content) VALUES (%s);",
-                (text,)
-            )
+        cur.execute("""
+        CREATE TABLE IF NOT EXISTS clean_udb (
+            id SERIAL PRIMARY KEY,
+            content TEXT
+        )
+        """)
 
+        # 2. NETTOYAGE DES TABLES (Évite les doublons à chaque run)
+        print(" Nettoyage des tables existantes...")
+        cur.execute("TRUNCATE TABLE raw_udb, clean_udb RESTART IDENTITY;")
+
+        # 3. Chargement des données brutes (raw)
+        if raw_file.exists():
+            with open(raw_file, "r", encoding="utf-8") as f:
+                raw_data = json.load(f)
+            for text in raw_data:
+                cur.execute("INSERT INTO raw_udb (content) VALUES (%s)", (text,))
+            print(f" {len(raw_data)} lignes insérées dans raw_udb")
+        else:
+            print(f" Fichier {raw_file} introuvable.")
+
+        # 4. Chargement des données nettoyées (clean)
+        if clean_file.exists():
+            with open(clean_file, "r", encoding="utf-8") as f:
+                clean_data = json.load(f)
+            for text in clean_data:
+                cur.execute("INSERT INTO clean_udb (content) VALUES (%s)", (text,))
+            print(f" {len(clean_data)} lignes insérées dans clean_udb")
+        else:
+            print(f" Fichier {clean_file} introuvable.")
+
+        # Validation finale
         conn.commit()
-        print(" Données chargées dans PostgreSQL")
+        cur.close()
+        print(" Données chargées avec succès dans PostgreSQL !")
 
     except Exception as e:
-        print(" Erreur :", e)
-
+        print(f" Erreur lors du chargement : {e}")
+        if conn:
+            conn.rollback()
+        raise e # On remonte l'erreur pour l'orchestrateur
     finally:
-        if cursor is not None:
-            cursor.close()
-        if conn is not None:
+        if conn:
             conn.close()
 
 if __name__ == "__main__":
-    load_to_postgres()
+    run_load()

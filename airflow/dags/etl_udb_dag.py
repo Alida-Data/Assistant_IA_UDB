@@ -12,14 +12,14 @@ with DAG(
     dag_id="udb_etl_pipeline",
     default_args=default_args,
     start_date=datetime(2026, 1, 1),
-    schedule_interval="0 6 * * *",  #  Tous les jours à 06h00
+    schedule="0 14 * * *",  # Tous les jours à 20h00
     catchup=False,
     tags=["udb", "etl"],
 ) as dag:
 
     extract_task = BashOperator(
         task_id="extract_udb",
-        bash_command="python /opt/airflow/src/extraction/extract.py"
+        bash_command="python /opt/airflow/src/extract/extract_udb.py"
     )
 
     transform_task = BashOperator(

@@ -1,0 +1,92 @@
+[2026-03-11T14:00:04.150+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-11T14:00:04.194+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [queued]>
+[2026-03-11T14:00:04.214+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [queued]>
+[2026-03-11T14:00:04.224+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-11T14:00:04.254+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): transform_udb> on 2026-03-10 14:00:00+00:00
+[2026-03-11T14:00:04.270+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'transform_udb', 'scheduled__2026-03-10T14:00:00+00:00', '--job-id', '20', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmpb7r_k5_k']
+[2026-03-11T14:00:04.274+0000] {standard_task_runner.py:91} INFO - Job 20: Subtask transform_udb
+[2026-03-11T14:00:04.275+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=387) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-11T14:00:04.276+0000] {standard_task_runner.py:64} INFO - Started process 388 to run task
+[2026-03-11T14:00:04.342+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [running]> on host 750836adfe3a
+[2026-03-11T14:00:04.481+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='transform_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-10T14:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-10T14:00:00+00:00'
+[2026-03-11T14:00:04.483+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-11T14:00:04.500+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-11T14:00:04.502+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/transformation/transform_udb.py']
+[2026-03-11T14:00:04.511+0000] {subprocess.py:86} INFO - Output:
+[2026-03-11T14:00:04.716+0000] {subprocess.py:93} INFO - ⚙️ Nettoyage des données depuis /opt/***/data/raw_udb.json...
+[2026-03-11T14:00:04.718+0000] {subprocess.py:93} INFO - 0 textes uniques et nettoyés sauvés dans /opt/***/data/clean_udb.json
+[2026-03-11T14:00:04.726+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-11T14:00:04.728+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-11T14:00:04.798+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=udb_etl_pipeline, task_id=transform_udb, run_id=scheduled__2026-03-10T14:00:00+00:00, execution_date=20260310T140000, start_date=20260311T140004, end_date=20260311T140004
+[2026-03-11T14:00:04.852+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-03-11T14:00:04.904+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-11T14:00:04.909+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-03-11T22:52:26.487+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-11T22:52:26.563+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [queued]>
+[2026-03-11T22:52:26.577+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [queued]>
+[2026-03-11T22:52:26.578+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-11T22:52:26.595+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): transform_udb> on 2026-03-10 14:00:00+00:00
+[2026-03-11T22:52:26.616+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'transform_udb', 'scheduled__2026-03-10T14:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmpo1vxdmo7']
+[2026-03-11T22:52:26.620+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=252) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-11T22:52:26.627+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask transform_udb
+[2026-03-11T22:52:26.627+0000] {standard_task_runner.py:64} INFO - Started process 253 to run task
+[2026-03-11T22:52:26.721+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [running]> on host 005db31061ee
+[2026-03-11T22:52:26.868+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='transform_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-10T14:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-10T14:00:00+00:00'
+[2026-03-11T22:52:26.869+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-11T22:52:26.894+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-11T22:52:26.899+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/transformation/transform_udb.py']
+[2026-03-11T22:52:26.914+0000] {subprocess.py:86} INFO - Output:
+[2026-03-11T22:52:27.158+0000] {subprocess.py:93} INFO - ⚙️ Nettoyage des données depuis /opt/***/data/raw_udb.json...
+[2026-03-11T22:52:27.159+0000] {subprocess.py:93} INFO - 10 textes uniques et nettoyés sauvés dans /opt/***/data/clean_udb.json
+[2026-03-11T22:52:27.166+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-11T22:52:27.168+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-11T22:52:27.222+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=udb_etl_pipeline, task_id=transform_udb, run_id=scheduled__2026-03-10T14:00:00+00:00, execution_date=20260310T140000, start_date=20260311T225226, end_date=20260311T225227
+[2026-03-11T22:52:27.284+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-03-11T22:52:27.324+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-11T22:52:27.327+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-03-11T23:16:30.366+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-11T23:16:30.447+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [queued]>
+[2026-03-11T23:16:30.465+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [queued]>
+[2026-03-11T23:16:30.466+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-11T23:16:30.490+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): transform_udb> on 2026-03-10 14:00:00+00:00
+[2026-03-11T23:16:30.499+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'transform_udb', 'scheduled__2026-03-10T14:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmp67m_tg6z']
+[2026-03-11T23:16:30.506+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask transform_udb
+[2026-03-11T23:16:30.508+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=186) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-11T23:16:30.511+0000] {standard_task_runner.py:64} INFO - Started process 188 to run task
+[2026-03-11T23:16:30.604+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [running]> on host 48483764077b
+[2026-03-11T23:16:30.812+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='transform_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-10T14:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-10T14:00:00+00:00'
+[2026-03-11T23:16:30.814+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-11T23:16:30.876+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-11T23:16:30.879+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/transformation/transform_udb.py']
+[2026-03-11T23:16:30.909+0000] {subprocess.py:86} INFO - Output:
+[2026-03-11T23:16:31.218+0000] {subprocess.py:93} INFO - ⚙️ Nettoyage des données depuis /opt/***/data/raw_udb.json...
+[2026-03-11T23:16:31.219+0000] {subprocess.py:93} INFO - 10 textes uniques et nettoyés sauvés dans /opt/***/data/clean_udb.json
+[2026-03-11T23:16:31.227+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-11T23:16:31.228+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-11T23:16:31.278+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=udb_etl_pipeline, task_id=transform_udb, run_id=scheduled__2026-03-10T14:00:00+00:00, execution_date=20260310T140000, start_date=20260311T231630, end_date=20260311T231631
+[2026-03-11T23:16:31.329+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-03-11T23:16:31.364+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-11T23:16:31.367+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-03-11T23:38:46.989+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-11T23:38:47.123+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [queued]>
+[2026-03-11T23:38:47.149+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [queued]>
+[2026-03-11T23:38:47.164+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-11T23:38:47.202+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): transform_udb> on 2026-03-10 14:00:00+00:00
+[2026-03-11T23:38:47.237+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'transform_udb', 'scheduled__2026-03-10T14:00:00+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmpuhkxeiy5']
+[2026-03-11T23:38:47.256+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=185) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-11T23:38:47.267+0000] {standard_task_runner.py:91} INFO - Job 4: Subtask transform_udb
+[2026-03-11T23:38:47.269+0000] {standard_task_runner.py:64} INFO - Started process 189 to run task
+[2026-03-11T23:38:47.770+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.transform_udb scheduled__2026-03-10T14:00:00+00:00 [running]> on host 124b410cc071
+[2026-03-11T23:38:48.432+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='transform_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-10T14:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-10T14:00:00+00:00'
+[2026-03-11T23:38:48.438+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-11T23:38:48.519+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-11T23:38:48.523+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/transformation/transform_udb.py']
+[2026-03-11T23:38:48.564+0000] {subprocess.py:86} INFO - Output:
+[2026-03-11T23:38:49.605+0000] {subprocess.py:93} INFO - ⚙️ Nettoyage des données depuis /opt/***/data/raw_udb.json...
+[2026-03-11T23:38:49.607+0000] {subprocess.py:93} INFO - 10 textes uniques et nettoyés sauvés dans /opt/***/data/clean_udb.json
+[2026-03-11T23:38:49.627+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-11T23:38:49.630+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-11T23:38:49.764+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=udb_etl_pipeline, task_id=transform_udb, run_id=scheduled__2026-03-10T14:00:00+00:00, execution_date=20260310T140000, start_date=20260311T233847, end_date=20260311T233849
+[2026-03-11T23:38:49.878+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-03-11T23:38:49.934+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-03-11T23:38:49.937+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

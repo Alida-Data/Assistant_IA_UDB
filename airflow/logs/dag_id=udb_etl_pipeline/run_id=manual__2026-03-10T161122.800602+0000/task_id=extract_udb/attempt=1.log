@@ -1,0 +1,25 @@
+[2026-03-10T16:11:24.710+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-10T16:11:24.804+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.extract_udb manual__2026-03-10T16:11:22.800602+00:00 [queued]>
+[2026-03-10T16:11:24.834+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.extract_udb manual__2026-03-10T16:11:22.800602+00:00 [queued]>
+[2026-03-10T16:11:24.844+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-10T16:11:24.876+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): extract_udb> on 2026-03-10 16:11:22.800602+00:00
+[2026-03-10T16:11:24.893+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'extract_udb', 'manual__2026-03-10T16:11:22.800602+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmp4f5dnbjv']
+[2026-03-10T16:11:24.902+0000] {standard_task_runner.py:91} INFO - Job 11: Subtask extract_udb
+[2026-03-10T16:11:24.902+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=292) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-10T16:11:24.905+0000] {standard_task_runner.py:64} INFO - Started process 293 to run task
+[2026-03-10T16:11:25.248+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.extract_udb manual__2026-03-10T16:11:22.800602+00:00 [running]> on host b550739ca60b
+[2026-03-10T16:11:25.678+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='extract_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-10T16:11:22.800602+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-10T16:11:22.800602+00:00'
+[2026-03-10T16:11:25.683+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-10T16:11:25.772+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-10T16:11:25.778+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/extract/extract_udb.py']
+[2026-03-10T16:11:25.812+0000] {subprocess.py:86} INFO - Output:
+[2026-03-10T16:11:51.063+0000] {subprocess.py:93} INFO - Scraping: https://www.udb.sn
+[2026-03-10T16:11:51.066+0000] {subprocess.py:93} INFO - Erreur extraction sur https://www.udb.sn: HTTPSConnectionPool(host='www.udb.sn', port=443): Read timed out. (read timeout=10)
+[2026-03-10T16:11:51.069+0000] {subprocess.py:93} INFO - Erreur récupération liens sur https://www.udb.sn: HTTPSConnectionPool(host='www.udb.sn', port=443): Read timed out. (read timeout=10)
+[2026-03-10T16:11:51.073+0000] {subprocess.py:93} INFO - Attention : Aucune donnée collectée !
+[2026-03-10T16:11:51.079+0000] {subprocess.py:93} INFO - Succès : 1 éléments sauvegardés dans /opt/***/data/raw_udb.json
+[2026-03-10T16:11:51.236+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-10T16:11:51.241+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-10T16:11:51.410+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=udb_etl_pipeline, task_id=extract_udb, run_id=manual__2026-03-10T16:11:22.800602+00:00, execution_date=20260310T161122, start_date=20260310T161124, end_date=20260310T161151
+[2026-03-10T16:11:51.515+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-03-10T16:11:51.640+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

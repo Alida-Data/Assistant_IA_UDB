@@ -1,30 +1,37 @@
-from bs4 import BeautifulSoup
+
 from pathlib import Path
 import json
 
-BASE_DIR = Path(__file__).resolve().parents[2]
-DATA_DIR = BASE_DIR / "data"
+# Chemin absolu pour Docker (recommandé) ou relatif via BASE_DIR
+DATA_DIR = Path("/opt/airflow/data")
 
-def transform():
-
-    input_file = DATA_DIR / "raw_udb.html"
+def run_transform(): # Renommé pour l'importation
+    input_file = DATA_DIR / "raw_udb.json"
     output_file = DATA_DIR / "clean_udb.json"
 
+    if not input_file.exists():
+        print(f" Erreur : {input_file} introuvable. L'extraction a-t-elle réussi ?")
+        return
+
+    print(f"⚙️ Nettoyage des données depuis {input_file}...")
+    
     with open(input_file, "r", encoding="utf-8") as f:
-        soup = BeautifulSoup(f, "html.parser")
+        texts = json.load(f)
 
-    # Exemple : récupérer tous les textes du site
-    texts = []
+    # Utilisation d'un set pour supprimer les doublons exacts lors de la transformation
+    clean_texts = []
+    seen = set()
 
-    for tag in soup.find_all(["p", "h1", "h2", "h3", "li"]):
-        text = tag.get_text(strip=True)
-        if text:
-            texts.append(text)
+    for text in texts:
+        text = " ".join(text.split()) # Nettoie les espaces
+        if len(text) > 40 and text not in seen:
+            clean_texts.append(text)
+            seen.add(text)
 
     with open(output_file, "w", encoding="utf-8") as f:
-        json.dump(texts, f, ensure_ascii=False, indent=2)
+        json.dump(clean_texts, f, ensure_ascii=False, indent=2)
 
-    print(" Transformation terminée")
+    print(f"{len(clean_texts)} textes uniques et nettoyés sauvés dans {output_file}")
 
 if __name__ == "__main__":
-    transform()
+    run_transform()
