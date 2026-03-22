@@ -1,0 +1,142 @@
+[2026-03-20T14:00:16.743+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-20T14:00:16.794+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-19T14:00:00+00:00 [queued]>
+[2026-03-20T14:00:16.808+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-19T14:00:00+00:00 [queued]>
+[2026-03-20T14:00:16.818+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-20T14:00:16.836+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): load_udb> on 2026-03-19 14:00:00+00:00
+[2026-03-20T14:00:16.845+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'load_udb', 'scheduled__2026-03-19T14:00:00+00:00', '--job-id', '48', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmp1iwaj_oj']
+[2026-03-20T14:00:16.848+0000] {standard_task_runner.py:91} INFO - Job 48: Subtask load_udb
+[2026-03-20T14:00:16.848+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=1459) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-20T14:00:16.849+0000] {standard_task_runner.py:64} INFO - Started process 1460 to run task
+[2026-03-20T14:00:16.915+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-19T14:00:00+00:00 [running]> on host e3ea0c114ced
+[2026-03-20T14:00:17.031+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='load_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-19T14:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-19T14:00:00+00:00'
+[2026-03-20T14:00:17.033+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-20T14:00:17.050+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-20T14:00:17.051+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python /opt/***/src/load/load_udb.py']
+[2026-03-20T14:00:17.060+0000] {subprocess.py:86} INFO - Output:
+[2026-03-20T14:00:17.472+0000] {subprocess.py:93} INFO -  Démarrage du chargement PostgreSQL...
+[2026-03-20T14:00:17.473+0000] {subprocess.py:93} INFO -  Vérification des tables...
+[2026-03-20T14:00:17.474+0000] {subprocess.py:93} INFO -  Nettoyage des tables (Truncate)...
+[2026-03-20T14:00:17.474+0000] {subprocess.py:93} INFO -  20 lignes chargées dans raw_udb
+[2026-03-20T14:00:17.475+0000] {subprocess.py:93} INFO -  18 lignes chargées dans clean_udb
+[2026-03-20T14:00:17.476+0000] {subprocess.py:93} INFO -  Chargement terminé avec succès !
+[2026-03-20T14:00:17.477+0000] {subprocess.py:93} INFO - 🔌 Connexion PostgreSQL fermée.
+[2026-03-20T14:00:17.485+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-03-20T14:00:17.486+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-20T14:00:17.517+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=udb_etl_pipeline, task_id=load_udb, run_id=scheduled__2026-03-19T14:00:00+00:00, execution_date=20260319T140000, start_date=20260320T140016, end_date=20260320T140017
+[2026-03-20T14:00:17.546+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-03-20T14:00:17.566+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-20T14:00:17.569+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-03-20T16:46:32.013+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-20T16:46:32.061+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-19T14:00:00+00:00 [queued]>
+[2026-03-20T16:46:32.072+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-19T14:00:00+00:00 [queued]>
+[2026-03-20T16:46:32.073+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-20T16:46:32.091+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): load_udb> on 2026-03-19 14:00:00+00:00
+[2026-03-20T16:46:32.101+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'load_udb', 'scheduled__2026-03-19T14:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmppn5tlhad']
+[2026-03-20T16:46:32.105+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=192) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-20T16:46:32.105+0000] {standard_task_runner.py:91} INFO - Job 6: Subtask load_udb
+[2026-03-20T16:46:32.106+0000] {standard_task_runner.py:64} INFO - Started process 193 to run task
+[2026-03-20T16:46:32.181+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-19T14:00:00+00:00 [running]> on host b5b0c5ba6058
+[2026-03-20T16:46:32.298+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='load_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-19T14:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-19T14:00:00+00:00'
+[2026-03-20T16:46:32.300+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-20T16:46:32.317+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-20T16:46:32.320+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'export PYTHONPATH=/opt/***/src && python /opt/***/src/load/load_udb.py']
+[2026-03-20T16:46:32.330+0000] {subprocess.py:86} INFO - Output:
+[2026-03-20T16:46:32.780+0000] {subprocess.py:93} INFO -  Démarrage du chargement PostgreSQL...
+[2026-03-20T16:46:32.781+0000] {subprocess.py:93} INFO -  Vérification des tables...
+[2026-03-20T16:46:32.782+0000] {subprocess.py:93} INFO -  Erreur de base de données : duplicate key value violates unique constraint "pg_class_relname_nsp_index"
+[2026-03-20T16:46:32.783+0000] {subprocess.py:93} INFO - DETAIL:  Key (relname, relnamespace)=(raw_udb_id_seq, 2200) already exists.
+[2026-03-20T16:46:32.784+0000] {subprocess.py:93} INFO - 
+[2026-03-20T16:46:32.785+0000] {subprocess.py:93} INFO - 🔌 Connexion PostgreSQL fermée.
+[2026-03-20T16:46:32.786+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-20T16:46:32.787+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 126, in <module>
+[2026-03-20T16:46:32.788+0000] {subprocess.py:93} INFO -     run_load()
+[2026-03-20T16:46:32.789+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 123, in run_load
+[2026-03-20T16:46:32.791+0000] {subprocess.py:93} INFO -     loader.run()
+[2026-03-20T16:46:32.791+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 108, in run
+[2026-03-20T16:46:32.795+0000] {subprocess.py:93} INFO -     raise e
+[2026-03-20T16:46:32.796+0000] {subprocess.py:93} INFO -     ^^^^^^^
+[2026-03-20T16:46:32.797+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 92, in run
+[2026-03-20T16:46:32.799+0000] {subprocess.py:93} INFO -     self.create_tables(cur)
+[2026-03-20T16:46:32.799+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 34, in create_tables
+[2026-03-20T16:46:32.806+0000] {subprocess.py:93} INFO -     cursor.execute("""
+[2026-03-20T16:46:32.807+0000] {subprocess.py:93} INFO - psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "pg_class_relname_nsp_index"
+[2026-03-20T16:46:32.807+0000] {subprocess.py:93} INFO - DETAIL:  Key (relname, relnamespace)=(raw_udb_id_seq, 2200) already exists.
+[2026-03-20T16:46:32.809+0000] {subprocess.py:93} INFO - 
+[2026-03-20T16:46:32.820+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-03-20T16:46:32.821+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-20T16:46:32.837+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-03-20T16:46:32.842+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=udb_etl_pipeline, task_id=load_udb, run_id=scheduled__2026-03-19T14:00:00+00:00, execution_date=20260319T140000, start_date=20260320T164632, end_date=20260320T164632
+[2026-03-20T16:46:32.858+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 6 for task load_udb (Bash command failed. The command returned a non-zero exit code 1.; 193)
+[2026-03-20T16:46:32.883+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-03-20T16:46:32.911+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-20T16:46:32.914+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2026-03-20T17:03:36.698+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-03-20T17:03:36.747+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-19T14:00:00+00:00 [queued]>
+[2026-03-20T17:03:36.758+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-19T14:00:00+00:00 [queued]>
+[2026-03-20T17:03:36.758+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-03-20T17:03:36.773+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): load_udb> on 2026-03-19 14:00:00+00:00
+[2026-03-20T17:03:36.783+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'udb_etl_pipeline', 'load_udb', 'scheduled__2026-03-19T14:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/etl_udb_dag.py', '--cfg-path', '/tmp/tmpjkpdvg5w']
+[2026-03-20T17:03:36.786+0000] {standard_task_runner.py:91} INFO - Job 6: Subtask load_udb
+[2026-03-20T17:03:36.787+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=191) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-03-20T17:03:36.788+0000] {standard_task_runner.py:64} INFO - Started process 193 to run task
+[2026-03-20T17:03:36.857+0000] {task_command.py:426} INFO - Running <TaskInstance: udb_etl_pipeline.load_udb scheduled__2026-03-19T14:00:00+00:00 [running]> on host 337cfb0d3f9d
+[2026-03-20T17:03:36.980+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='udb_etl_pipeline' AIRFLOW_CTX_TASK_ID='load_udb' AIRFLOW_CTX_EXECUTION_DATE='2026-03-19T14:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-03-19T14:00:00+00:00'
+[2026-03-20T17:03:36.981+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-03-20T17:03:36.996+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-03-20T17:03:36.998+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'export PYTHONPATH=/opt/***/src && python /opt/***/src/load/load_udb.py']
+[2026-03-20T17:03:37.008+0000] {subprocess.py:86} INFO - Output:
+[2026-03-20T17:03:37.396+0000] {subprocess.py:93} INFO -  Démarrage du chargement PostgreSQL...
+[2026-03-20T17:03:37.398+0000] {subprocess.py:93} INFO -  Vérification des tables...
+[2026-03-20T17:03:37.399+0000] {subprocess.py:93} INFO -  Erreur de base de données : duplicate key value violates unique constraint "pg_class_relname_nsp_index"
+[2026-03-20T17:03:37.400+0000] {subprocess.py:93} INFO - DETAIL:  Key (relname, relnamespace)=(raw_udb_id_seq, 2200) already exists.
+[2026-03-20T17:03:37.400+0000] {subprocess.py:93} INFO - 
+[2026-03-20T17:03:37.401+0000] {subprocess.py:93} INFO - 🔌 Connexion PostgreSQL fermée.
+[2026-03-20T17:03:37.401+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-03-20T17:03:37.402+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 126, in <module>
+[2026-03-20T17:03:37.403+0000] {subprocess.py:93} INFO -     run_load()
+[2026-03-20T17:03:37.403+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 123, in run_load
+[2026-03-20T17:03:37.405+0000] {subprocess.py:93} INFO -     loader.run()
+[2026-03-20T17:03:37.406+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 108, in run
+[2026-03-20T17:03:37.409+0000] {subprocess.py:93} INFO -     raise e
+[2026-03-20T17:03:37.410+0000] {subprocess.py:93} INFO -     ^^^^^^^
+[2026-03-20T17:03:37.411+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 92, in run
+[2026-03-20T17:03:37.414+0000] {subprocess.py:93} INFO -     self.create_tables(cur)
+[2026-03-20T17:03:37.415+0000] {subprocess.py:93} INFO -   File "/opt/***/src/load/load_udb.py", line 34, in create_tables
+[2026-03-20T17:03:37.418+0000] {subprocess.py:93} INFO -     cursor.execute("""
+[2026-03-20T17:03:37.419+0000] {subprocess.py:93} INFO - psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "pg_class_relname_nsp_index"
+[2026-03-20T17:03:37.419+0000] {subprocess.py:93} INFO - DETAIL:  Key (relname, relnamespace)=(raw_udb_id_seq, 2200) already exists.
+[2026-03-20T17:03:37.420+0000] {subprocess.py:93} INFO - 
+[2026-03-20T17:03:37.435+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-03-20T17:03:37.436+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-03-20T17:03:37.452+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-03-20T17:03:37.457+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=udb_etl_pipeline, task_id=load_udb, run_id=scheduled__2026-03-19T14:00:00+00:00, execution_date=20260319T140000, start_date=20260320T170336, end_date=20260320T170337
+[2026-03-20T17:03:37.471+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 6 for task load_udb (Bash command failed. The command returned a non-zero exit code 1.; 193)
+[2026-03-20T17:03:37.484+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-03-20T17:03:37.507+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-03-20T17:03:37.509+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

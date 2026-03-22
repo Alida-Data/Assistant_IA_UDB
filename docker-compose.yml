@@ -36,11 +36,13 @@
       AIRFLOW__CORE__LOAD_EXAMPLES: "False"
       AIRFLOW__CORE__FERNET_KEY: fTKDVVmguv21kd1D_mowJJvzAbtF10xLmu0wX7zJNEk=
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres:5432/airflow
+      PIP_ADDITIONAL_REQUIREMENTS: ${_PIP_ADDITIONAL_REQUIREMENTS:-pgvector sentence-transformers}
     volumes:
       - ./airflow/dags:/opt/airflow/dags
       - ./airflow/logs:/opt/airflow/logs
       - ./airflow/plugins:/opt/airflow/plugins
       - ./src:/opt/airflow/src
+      - ./data:/opt/airflow/data
     command: >
       bash -c "
       airflow db upgrade &&
@@ -69,10 +71,13 @@
       AIRFLOW__CORE__LOAD_EXAMPLES: "False"
       AIRFLOW__CORE__FERNET_KEY: fTKDVVmguv21kd1D_mowJJvzAbtF10xLmu0wX7zJNEk=
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres:5432/airflow
+      PIP_ADDITIONAL_REQUIREMENTS: ${_PIP_ADDITIONAL_REQUIREMENTS:-pgvector sentence-transformers}
+      
     volumes:
       - ./airflow/dags:/opt/airflow/dags
       - ./airflow/logs:/opt/airflow/logs
       - ./airflow/plugins:/opt/airflow/plugins
+      - ${AIRFLOW_PROJ_DIR:-.}/requirements.txt:/requirements.txt
       - ./src:/opt/airflow/src
       - ./data:/opt/airflow/data
     ports:
@@ -95,10 +100,15 @@
       AIRFLOW__CORE__LOAD_EXAMPLES: "False"
       AIRFLOW__CORE__FERNET_KEY: fTKDVVmguv21kd1D_mowJJvzAbtF10xLmu0wX7zJNEk=
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres:5432/airflow
+      PIP_ADDITIONAL_REQUIREMENTS: ${_PIP_ADDITIONAL_REQUIREMENTS:-pgvector sentence-transformers}
+      
     volumes:
       - ./airflow/dags:/opt/airflow/dags
       - ./airflow/logs:/opt/airflow/logs
       - ./airflow/plugins:/opt/airflow/plugins
+      - ${AIRFLOW_PROJ_DIR:-.}/requirements.txt:/requirements.txt 
+      - .:/opt/airflow
+      - ./scripts:/opt/airflow/scripts
       - ./src:/opt/airflow/src
       - ./data:/opt/airflow/data
     command: scheduler
@@ -129,8 +139,7 @@
     volumes:
       - ollama_data:/root/.ollama
     restart: always
-
-
+ 
   # ---------------------------
   # n8n automation
   # ---------------------------
@@ -142,31 +151,24 @@
     environment:
       - N8N_PROTOCOL=http
       - NODE_ENV=production
-      - GENERIC_TIMEZONE=Europe/Paris
+      - GENERIC_TIMEZONE=Africa/Dakar
+      - N8N_USER_MANAGEMENT_DISABLED=true
       - DB_TYPE=postgresdb
       - DB_POSTGRESDB_HOST=postgres
-      - DB_POSTGRESDB_DATABASE=airflow
-      - DB_POSTGRESDB_USER=airflow
-      - DB_POSTGRESDB_PASSWORD=airflow
+      - DB_POSTGRESDB_PORT=5432
+      - DB_POSTGRESDB_DATABASE=${POSTGRES_DB}
+      - DB_POSTGRESDB_USER=${POSTGRES_USER}
+      - DB_POSTGRESDB_PASSWORD=${POSTGRES_PASSWORD}
     depends_on:
-      - postgres
+      postgres:
+        condition: service_healthy
+      ollama:
+        condition: service_started
     volumes:
       - n8n_data:/home/node/.n8n
+      - ./data:/home/node/data  # CRITIQUE : Pour que n8n lise ton JSON à la racine
     restart: always
-
-
-  # ---------------------------
-  # Loki
-  # ---------------------------
-  loki:
-    image: grafana/loki:2.9.3
-    container_name: loki
-    ports:
-      - "3100:3100"
-    command: -config.file=/etc/loki/local-config.yaml
-    restart: always
-
-
+  
   # ---------------------------
   # Grafana
   # ---------------------------
@@ -189,3 +191,4 @@
   mlflow_data:
   ollama_data:
   n8n_data:
+  

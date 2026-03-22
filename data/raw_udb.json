@@ -1,21 +1,922 @@
 [
-  "Professeur Sakhir THIAM Président de l'U.D-B",
-  "Navigation Rapide",
-  "Vous pouvez nous contacterTel: +221 33 825 36 11Fax: +221 33 825 36 09",
-  "18 Novembre 2015",
-  "Etudier dans un centre d’excellence,L’Université Dakar-Bourguiba,C’est allier l’efficacité de la formation,Et les vertus de la proximité,Dans un espace de Teraanga,Illuminé par le carré d’étoiles,Connaissance,Compétence, Convivialité, Civisme",
-  "EVENEMENT",
-  "Contact",
-  "Cérémonie de la remise des diplômes17 Novembre 2015Promotion 2014-2015",
-  "12, Avenue Bourguiba",
-  "Rentrée académique 2016-201707 Novembre 2016Sous réserve de modification",
-  "Professeur Sakhir THIAM Président de l'U.D-BMot du Président de l'U.D-BEtudier dans un centre d’excellence,L’Université Dakar-Bourguiba,C’est allier l’efficacité de la formation,Et les vertus de la proximité,Dans un espace de Teraanga,Illuminé par le carré d’étoiles,Connaissance,Compétence, Convivialité, Civisme",
-  "Devise: \"Des ténèbres vers la lumière\"Bakk: Génn Ci lëndëm tàbbi Ci leer",
-  "Forum UDB-Entreprise18 Novembre 2015Panel d'entreprise",
-  "UDB Copyright © 1995-2017. All rights reserved by Jenmedia",
-  "17 Novembre 2015",
-  "Localisation",
-  "ContactVous pouvez nous contacterTel: +221 33 825 36 11Fax: +221 33 825 36 09FacebookTwitterGoogle PlusLinkedinYoutubeFlickr",
-  "DIPLOMES ACCREDITES",
-  "07 Novembre 2016"
+  {
+    "text": "Présentation: La bibliothèque de l’UDB a été implantée en même temps que l’université elle-même.\r\nElle se trouve dans un local à part entière au deuxième étage du deuxième bâtiment avec une superficie de 120 m2. Sa mission est de mettre à la disposition de ces utilisateurs la documentation nécessaire sans distinction d’âge, de sexe, de filière, et de leur appartenance ethnique ou religieuse. C'est une bibliothèque d'études et de recherches. Elle assure trois fonctions essentielles que sont : la collecte (réception), le traitement et le prêt. \r\nÀ l’intérieur on y identifie : L’aire de consultation : destinée à la consultation des documents par les utilisateurs. Elle se compose de tables et de chaises. Ces tables et ces chaises sont au nombre de 17 et 34 respectivement.\r\nL’aire de prêt: ou se situe les bureaux du personnel et qui servent d’accueil, d’orientions et de prêt.\r\nLes rayonnages (en bois):sont au nombre de 8 et permettent de classer les documents. Accès a la bibliothèque L’accès à la bibliothèque n’est soumis à aucun contrôle, sauf présentation de la carte d’étudiant. Cette carte permet aux utilisateurs de bénéficier des services de la bibliothèque. Services aux usagers: Accès aux collections L’accès aux collections de la bibliothèque est indirect.\r\nLorsqu’un utilisateur a besoin d’un document (livre ou mémoire), il s’adresse\r\ndirectement au bibliothécaire en formulant son besoin de manière précise. La consultation des documents La consultation des documents se fait de deux manières : la consultation sur place et le prêt à domicile. La consultation sur place : La consultation sur place concerne toutes les collections de la bibliothèque (ouvrage et mémoire) sur présentation de la carte d’étudiant. Le prêt à domicile : Le prêt à domicile est exclusivement réservé aux professeurs de l’université, aux personnels administratifs et techniques et aux étudiants de\r\nMasters II (DESS). Horaire La bibliothèque est ouverte Du lundi au vendredi Matin : 8H 30mn -12h Apres midi : 15H- 18h Le samedi : 8 H - 12 H Fonds documentaire: La bibliothèque de l’Université Dakar Bourguiba a un fonds documentaire bien déterminé lié à la spécificité des cours dispensés à l'UDB (Droit, Mathématique, Informatique, économie, gestion, comptabilité, anglais, littérature, etc…). Il est constitué essentiellement de monographie et de mémoire. Ce fonds sera bientôt informatisé et disponible sur le Web. Les Ouvrages Ils s’évaluent aujourd'hui à plus de 1000 ouvrages composés de monographies, d'ouvrages de référence, d'encyclopédies et de dictionnaires.\r\nLes ouvrages sont classés par ordre chronologique et par thème. Ils sont rangés selon une classification maison. Les Mémoires La bibliothèque dispose de plus de 2000 mémoires soutenus et déposés par les étudiants de la 4eme Année et du Master II (DESS). Ils sont entreposés par ordre chronologique. L’accès aux mémoires est facilité par la tenue d'un fichier manuel, permettant à l'usager d'orienter sa recherche selon qu'il dispose des informations sur l'auteur, le titre, ou le sujet dont traite le document. Personnel: La bibliothèque met à la disposition des utilisateurs un personnel compétent pour les aider à la recherche et les guider au sein de la bibliothèque. Elle est essentiellement composée de 3 personnes.\r\nL’un, chargé de la réception, de l’enregistrement, de la cotation, de l’estampillage, du classement des documents et la vérification des ouvrages et des mémoires de maitrise et de DESS.\r\nL’autre, chargé de l’analyse des demandes des utilisateurs, de la recherche des ouvrages sur les rayonnages et du prêt. Il a une connaissance avérée de l’ensemble des matières enseignées à l’U.D.B.\r\nEt enfin, un bibliothécaire professionnel licencié en bibliothéconomie et science de l’information documentaire à l’EBAD et chargé de valoriser et d’organiser le patrimoine documentaire de la bibliothèque.",
+    "source": "https://udb-sn.com/index.php?u=Bibliotheque",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Première année et deuxième année Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission#nav",
+    "category": "admission"
+  },
+  {
+    "text": "L´UDB entretien des relations étroites scientifiques d´échange et de recherche, qui aboutissent chaque année à l´organisation ou à la participation de forums et de conférences internationaux. Les diplômes de l´UDB étant reconnus par les universités occidentales, beaucoup d´étudiants issus de l´UDB ont intégré de grandes universités et écoles en Europe et en Amérique du Nord. Aussi, la forte communauté d´étudiants turcs inscrits dans plusieurs UFR et parfaitement intégrés dans le système universitaire, social, scientifique \r\nproposés par l´UDB, témoigne de la dimension internationale prise par l'UDB. Par ailleurs le Professeur Sakhir THIAM Président de l´UDB a été membre du Comité d´experts de la Division pour l´Administration Publique et la Gestion du développement de l´ONU de 2002 à 2005, il est classé parmi les meilleurs mathématiciens africains de tous les temps par The Mathematics Department of The State University of New York at Buffalo . L´UDB, dans sa politique d´ouverture, continue de nouer des partenariats scientifiques pédagogiques culturelles d´échange, de recherche avec d´autres universités locales, régionales et internationales.",
+    "source": "https://udb-sn.com/index.php?u=International",
+    "category": "general"
+  },
+  {
+    "text": "Nos diplômes sont reconnus par le CAMES et L'ANAQ-SUP Nos diplômes de Licence Licence en Ingénierie Jurique en Banque Assurance Finance (IJBA) Licence en Sciences de Gestion - Droit des Affaires Internationales (SG-DAI) Licence en Génie Informatique (INFO3) Licence en Sciences de Gestion (SG) Licence en Sciences Techniques Comptables Financières (STCF) Licence en Banque Assurance Finance (BAF) Licence en Langues et Affaires (LEA3) Nos diplômes de Master Master en Droit Maritime (DMA) Master en Gestion Juridique des Affaires (GJA) Master en Droit de l´Ingénierie Financière et Fiscale (DIFF) Master en Monnaie Banque Finance (MBF) Master en Finance Appliquée (FA) Master en Système Réseaux Télécom (SRT) Master en Génie Logiciel (GL) Master en Langues et Affaires (MLA)",
+    "source": "https://udb-sn.com/index.php?u=Diplome#nav",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Master II Droit d'Inscription: 100 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission",
+    "category": "admission"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=International#nav",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "l´UFR de Génie Juridique l´UFR de Génie Gestion Economique l´UFR de Sciences et Technologies l´UFR des Langues et Affaires Les Diplômes de l´UDB : L'UDB a adopté le format LMD en conformité avec le CAMES, les diplômes sont délivrés selon le système du CAMES: Le Diplôme de Licence sanctionne la fin des études de Licence. Le Diplôme de Master sanctionne la fin des études de spécialisation de 5ème année. Le Doctorat sanctionne 3 ans d´études doctorales. Les Enseigements Les enseignements comportent des cours, des travaux dirigés, des travaux pratiques, des projets,des stages et des ateliers d´imprégnation professionnelle. Ils sont regroupés en Unités d´Enseignement (UE) , chacune composée d´Eléments Constitutifs de l´Unité d´Enseignement (E.C.U.E) . A chaque UE est associé un poids en Crédits, et une compensation est réaliséeà l´intérieur de chaque U.E par décision d´un jury scientifique et par rapport aux notes obtenues, en tenant en compte les notes éliminatoires qui sont non compensables. Le corps professoral Il est constitué de professeurs titulaires des universités, de maîtres de conférence, de maîtres assistants, de docteurs, d´ingénieurs et de professionnels , tous inscrits sur une liste d´aptitude aux fonctions et objectifs visés par l´université.",
+    "source": "https://udb-sn.com/index.php?u=Formation#nav",
+    "category": "formation"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "Licence 3 Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission",
+    "category": "admission"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Nos diplômes sont reconnus par le CAMES et L'ANAQ-SUP Nos diplômes de Licence Licence en Ingénierie Jurique en Banque Assurance Finance (IJBA) Licence en Sciences de Gestion - Droit des Affaires Internationales (SG-DAI) Licence en Génie Informatique (INFO3) Licence en Sciences de Gestion (SG) Licence en Sciences Techniques Comptables Financières (STCF) Licence en Banque Assurance Finance (BAF) Licence en Langues et Affaires (LEA3) Nos diplômes de Master Master en Droit Maritime (DMA) Master en Gestion Juridique des Affaires (GJA) Master en Droit de l´Ingénierie Financière et Fiscale (DIFF) Master en Monnaie Banque Finance (MBF) Master en Finance Appliquée (FA) Master en Système Réseaux Télécom (SRT) Master en Génie Logiciel (GL) Master en Langues et Affaires (MLA)",
+    "source": "https://udb-sn.com/index.php?u=Diplome",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=International",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Presentation",
+    "category": "presentation"
+  },
+  {
+    "text": "Première année et deuxième année Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission",
+    "category": "admission"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Licence 3 Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission#nav",
+    "category": "admission"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "Conditions d'admission administratives et financières Conditions d'admission administratives Licence I et Licence II Le baccalauréat est exigé Le baccalauréat scientifique est exigé pour l'inscription en UFR de Sciences et Technologies. Pour s'inscrire en 2ème année, il faut réussir la 1ère année à l'UDB ou avoir une équivalence sur dossier validée par un jury scientifique. Licence 3 et Master I L'inscription en Licence dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur DEUP ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. De même, l'inscription en Maîtrise dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Licence ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. Master II et Doctorat L'inscription en Master dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Maîtrise ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. De même, l'inscription à un Doctorat dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Master ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. Conditions d'admission financières Première année et deuxième année Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois Licence 3 Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois Master I Droit d'Inscription: 40 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois Master II Droit d'Inscription: 100 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission",
+    "category": "admission"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Première année et deuxième année Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois Licence 3 Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois Master I Droit d'Inscription: 40 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois Master II Droit d'Inscription: 100 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission#nav",
+    "category": "admission"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Contact",
+    "category": "contact"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Partenaire#nav",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Diplome#nav",
+    "category": "general"
+  },
+  {
+    "text": "Conditions d'admission administratives et financières Conditions d'admission administratives Licence I et Licence II Le baccalauréat est exigé Le baccalauréat scientifique est exigé pour l'inscription en UFR de Sciences et Technologies. Pour s'inscrire en 2ème année, il faut réussir la 1ère année à l'UDB ou avoir une équivalence sur dossier validée par un jury scientifique. Licence 3 et Master I L'inscription en Licence dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur DEUP ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. De même, l'inscription en Maîtrise dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Licence ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. Master II et Doctorat L'inscription en Master dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Maîtrise ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. De même, l'inscription à un Doctorat dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Master ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. Conditions d'admission financières Première année et deuxième année Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois Licence 3 Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois Master I Droit d'Inscription: 40 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois Master II Droit d'Inscription: 100 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission#nav",
+    "category": "admission"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "l´UFR de Génie Juridique l´UFR de Génie Gestion Economique l´UFR de Sciences et Technologies l´UFR des Langues et Affaires Les Diplômes de l´UDB : L'UDB a adopté le format LMD en conformité avec le CAMES, les diplômes sont délivrés selon le système du CAMES: Le Diplôme de Licence sanctionne la fin des études de Licence. Le Diplôme de Master sanctionne la fin des études de spécialisation de 5ème année. Le Doctorat sanctionne 3 ans d´études doctorales. Les Enseigements Les enseignements comportent des cours, des travaux dirigés, des travaux pratiques, des projets,des stages et des ateliers d´imprégnation professionnelle. Ils sont regroupés en Unités d´Enseignement (UE) , chacune composée d´Eléments Constitutifs de l´Unité d´Enseignement (E.C.U.E) . A chaque UE est associé un poids en Crédits, et une compensation est réaliséeà l´intérieur de chaque U.E par décision d´un jury scientifique et par rapport aux notes obtenues, en tenant en compte les notes éliminatoires qui sont non compensables. Le corps professoral Il est constitué de professeurs titulaires des universités, de maîtres de conférence, de maîtres assistants, de docteurs, d´ingénieurs et de professionnels , tous inscrits sur une liste d´aptitude aux fonctions et objectifs visés par l´université.",
+    "source": "https://udb-sn.com/index.php?u=Formation",
+    "category": "formation"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Agrandir le plan Adresse: 12, Avenue Bourguiba BP:15744 DAKAR-FANN (SENEGAL) Phone: +221 33 825 36 11 Fax: +221 33 825 36 09 Email: info@udb-sn.com",
+    "source": "https://udb-sn.com/index.php?u=Contact",
+    "category": "contact"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Presentation#nav",
+    "category": "presentation"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Présentation: La bibliothèque de l’UDB a été implantée en même temps que l’université elle-même.\r\nElle se trouve dans un local à part entière au deuxième étage du deuxième bâtiment avec une superficie de 120 m2. Sa mission est de mettre à la disposition de ces utilisateurs la documentation nécessaire sans distinction d’âge, de sexe, de filière, et de leur appartenance ethnique ou religieuse. C'est une bibliothèque d'études et de recherches. Elle assure trois fonctions essentielles que sont : la collecte (réception), le traitement et le prêt. \r\nÀ l’intérieur on y identifie : L’aire de consultation : destinée à la consultation des documents par les utilisateurs. Elle se compose de tables et de chaises. Ces tables et ces chaises sont au nombre de 17 et 34 respectivement.\r\nL’aire de prêt: ou se situe les bureaux du personnel et qui servent d’accueil, d’orientions et de prêt.\r\nLes rayonnages (en bois):sont au nombre de 8 et permettent de classer les documents. Accès a la bibliothèque L’accès à la bibliothèque n’est soumis à aucun contrôle, sauf présentation de la carte d’étudiant. Cette carte permet aux utilisateurs de bénéficier des services de la bibliothèque. Services aux usagers: Accès aux collections L’accès aux collections de la bibliothèque est indirect.\r\nLorsqu’un utilisateur a besoin d’un document (livre ou mémoire), il s’adresse\r\ndirectement au bibliothécaire en formulant son besoin de manière précise. La consultation des documents La consultation des documents se fait de deux manières : la consultation sur place et le prêt à domicile. La consultation sur place : La consultation sur place concerne toutes les collections de la bibliothèque (ouvrage et mémoire) sur présentation de la carte d’étudiant. Le prêt à domicile : Le prêt à domicile est exclusivement réservé aux professeurs de l’université, aux personnels administratifs et techniques et aux étudiants de\r\nMasters II (DESS). Horaire La bibliothèque est ouverte Du lundi au vendredi Matin : 8H 30mn -12h Apres midi : 15H- 18h Le samedi : 8 H - 12 H Fonds documentaire: La bibliothèque de l’Université Dakar Bourguiba a un fonds documentaire bien déterminé lié à la spécificité des cours dispensés à l'UDB (Droit, Mathématique, Informatique, économie, gestion, comptabilité, anglais, littérature, etc…). Il est constitué essentiellement de monographie et de mémoire. Ce fonds sera bientôt informatisé et disponible sur le Web. Les Ouvrages Ils s’évaluent aujourd'hui à plus de 1000 ouvrages composés de monographies, d'ouvrages de référence, d'encyclopédies et de dictionnaires.\r\nLes ouvrages sont classés par ordre chronologique et par thème. Ils sont rangés selon une classification maison. Les Mémoires La bibliothèque dispose de plus de 2000 mémoires soutenus et déposés par les étudiants de la 4eme Année et du Master II (DESS). Ils sont entreposés par ordre chronologique. L’accès aux mémoires est facilité par la tenue d'un fichier manuel, permettant à l'usager d'orienter sa recherche selon qu'il dispose des informations sur l'auteur, le titre, ou le sujet dont traite le document. Personnel: La bibliothèque met à la disposition des utilisateurs un personnel compétent pour les aider à la recherche et les guider au sein de la bibliothèque. Elle est essentiellement composée de 3 personnes.\r\nL’un, chargé de la réception, de l’enregistrement, de la cotation, de l’estampillage, du classement des documents et la vérification des ouvrages et des mémoires de maitrise et de DESS.\r\nL’autre, chargé de l’analyse des demandes des utilisateurs, de la recherche des ouvrages sur les rayonnages et du prêt. Il a une connaissance avérée de l’ensemble des matières enseignées à l’U.D.B.\r\nEt enfin, un bibliothécaire professionnel licencié en bibliothéconomie et science de l’information documentaire à l’EBAD et chargé de valoriser et d’organiser le patrimoine documentaire de la bibliothèque.",
+    "source": "https://udb-sn.com/index.php?u=Bibliotheque#nav",
+    "category": "general"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Vie-Etudiant#nav",
+    "category": "general"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "Conditions d'admission administratives Licence I et Licence II Le baccalauréat est exigé Le baccalauréat scientifique est exigé pour l'inscription en UFR de Sciences et Technologies. Pour s'inscrire en 2ème année, il faut réussir la 1ère année à l'UDB ou avoir une équivalence sur dossier validée par un jury scientifique. Licence 3 et Master I L'inscription en Licence dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur DEUP ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. De même, l'inscription en Maîtrise dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Licence ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. Master II et Doctorat L'inscription en Master dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Maîtrise ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. De même, l'inscription à un Doctorat dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Master ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique.",
+    "source": "https://udb-sn.com/index.php?u=Admission#nav",
+    "category": "admission"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Bibliotheque#nav",
+    "category": "general"
+  },
+  {
+    "text": "Conditions d'admission administratives et financières",
+    "source": "https://udb-sn.com/index.php?u=Admission#nav",
+    "category": "admission"
+  },
+  {
+    "text": "Adresse: 12, Avenue Bourguiba BP:15744 DAKAR-FANN (SENEGAL) Phone: +221 33 825 36 11 Fax: +221 33 825 36 09 Email: info@udb-sn.com",
+    "source": "https://udb-sn.com/index.php?u=Contact#nav",
+    "category": "contact"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Conditions d'admission administratives Licence I et Licence II Le baccalauréat est exigé Le baccalauréat scientifique est exigé pour l'inscription en UFR de Sciences et Technologies. Pour s'inscrire en 2ème année, il faut réussir la 1ère année à l'UDB ou avoir une équivalence sur dossier validée par un jury scientifique. Licence 3 et Master I L'inscription en Licence dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur DEUP ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. De même, l'inscription en Maîtrise dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Licence ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. Master II et Doctorat L'inscription en Master dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Maîtrise ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique. De même, l'inscription à un Doctorat dans une UFR est possible pour les étudiants de l'UDB, qui ont validé leur Master ou pour les nouveaux étudiants qui ont une équivalence sur dossier validée par un jury scientifique.",
+    "source": "https://udb-sn.com/index.php?u=Admission",
+    "category": "admission"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "Master II Droit d'Inscription: 100 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission#nav",
+    "category": "admission"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Diplome",
+    "category": "general"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Admission",
+    "category": "admission"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Première année et deuxième année Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois Licence 3 Droit d'Inscription: 40 000 F CFA Droit de scolarité : 40 000 F CFA par mois pendant 9 mois Master I Droit d'Inscription: 40 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois Master II Droit d'Inscription: 100 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission",
+    "category": "admission"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Formation",
+    "category": "formation"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Admission#nav",
+    "category": "admission"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Vie-Etudiant",
+    "category": "general"
+  },
+  {
+    "text": "Les Unités de Formation et de Recherche (U.F.R) : l´UFR de Génie Juridique l´UFR de Génie Gestion Economique l´UFR de Sciences et Technologies l´UFR des Langues et Affaires Les Diplômes de l´UDB : L'UDB a adopté le format LMD en conformité avec le CAMES, les diplômes sont délivrés selon le système du CAMES: Le Diplôme de Licence sanctionne la fin des études de Licence. Le Diplôme de Master sanctionne la fin des études de spécialisation de 5ème année. Le Doctorat sanctionne 3 ans d´études doctorales. Les Enseigements Les enseignements comportent des cours, des travaux dirigés, des travaux pratiques, des projets,des stages et des ateliers d´imprégnation professionnelle. Ils sont regroupés en Unités d´Enseignement (UE) , chacune composée d´Eléments Constitutifs de l´Unité d´Enseignement (E.C.U.E) . A chaque UE est associé un poids en Crédits, et une compensation est réaliséeà l´intérieur de chaque U.E par décision d´un jury scientifique et par rapport aux notes obtenues, en tenant en compte les notes éliminatoires qui sont non compensables. Le corps professoral Il est constitué de professeurs titulaires des universités, de maîtres de conférence, de maîtres assistants, de docteurs, d´ingénieurs et de professionnels , tous inscrits sur une liste d´aptitude aux fonctions et objectifs visés par l´université.",
+    "source": "https://udb-sn.com/index.php?u=Formation",
+    "category": "formation"
+  },
+  {
+    "text": "Centre de recherche Découverte & Innovation",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "L´une des politiques majeures de l´UDB est de positionner l´étudiant au coeur du système universitaire, aussi bien du point de vue pédagogique, que du point de  vue administratif. En plus de ces 2 fondementaux, l´UDB a une forte culture sociale et culturelle, véhiculée depuis le sommet par le Professeur Sakhir THIAM en personne et transmise avec générosité aux étudiants. Différents Clubs culturels, sportifs, scientifiques composent l´univers associatif de l´université. Dans une symbiose optimum, chaque club propose individuellement ou en partenariat avec d´autres clubs des journées scientifiques, culturelles et sportives. Le soutien inconditionnel de l´administration,á travers des actes posés par le Professeur Sakhir THIAM, témoigne de la place accordée par l´université á la culture dans l´éducation et la formation scientifique.",
+    "source": "https://udb-sn.com/index.php?u=Vie-Etudiant",
+    "category": "general"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Première université privée du Sénégal, l´UDB est un établissement d´enseignement supérieur privé, laïque et apolitique jouissant de la personnalité juridique et d´une autonomie financière. Elle a été créée en 1995 par l'éminent Professeur Sakhir THIAM, agrégé de Mathématiques de l'Université de Paris, Docteur d'Etat ès Sciences Mathématiques et Docteur d'Etat en économie théorique des Universités Paris VI et Paris IX Dauphine, Homme des Arts et des Lettres.\r\nSoucieux de contribuer à l'épanouissement général de l´individu, à certains déblocages psychologiques, l´UDB intègre les éléments suivants : enseignement universitaire professionnalisé multidisciplinaire et exécuté selon trois sessions de formation (hiver, printemps, été). Implantée sur un site attrayant, l´environnement de l´UDB est vert avec un plus d´aménagement floral. L´Université Dakar Bourguiba présente tous les avantages liés à sa localisation dans l´arrondissement résidentiel de Grand Dakar, tout en étant insérée dans une zone où la moyenne industrie et les entreprises de service conservent toute leur place. La localisation géographique correspond à une zone stratégique à tout point de vue : un lieu d´implantation de plusieurs activités commerciales (banques, assurances, cabinets d´affaires, distribution pétrolière, services de télécommunication), un lieu de résidence à loyers accessibles pour les étudiants et un lieu bien desservie par les transports en commun réguliers.",
+    "source": "https://udb-sn.com/index.php?u=Presentation#nav",
+    "category": "presentation"
+  },
+  {
+    "text": "Adresse: 12, Avenue Bourguiba BP:15744 DAKAR-FANN (SENEGAL) Phone: +221 33 825 36 11 Fax: +221 33 825 36 09 Email: info@udb-sn.com",
+    "source": "https://udb-sn.com/index.php?u=Contact",
+    "category": "contact"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Partenaire",
+    "category": "general"
+  },
+  {
+    "text": "Master I Droit d'Inscription: 40 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission#nav",
+    "category": "admission"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Formation diplômante Former des professionnels",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "Conditions d'admission administratives et financières",
+    "source": "https://udb-sn.com/index.php?u=Admission",
+    "category": "admission"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Bibliotheque",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Contact#nav",
+    "category": "contact"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Etudier dans un centre d’excellence, L’Université Dakar-Bourguiba, C’est allier l’efficacité de la formation, Et les vertus de la proximité, Dans un espace de Teraanga, Illuminé par le carré d’étoiles,Connaissance, Compétence, Convivialité, Civisme",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "Master I Droit d'Inscription: 40 000 F CFA Droit de scolarité : 50 000 F CFA par mois pendant 9 mois",
+    "source": "https://udb-sn.com/index.php?u=Admission",
+    "category": "admission"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/index.php#nav",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Agrandir le plan Adresse: 12, Avenue Bourguiba BP:15744 DAKAR-FANN (SENEGAL) Phone: +221 33 825 36 11 Fax: +221 33 825 36 09 Email: info@udb-sn.com",
+    "source": "https://udb-sn.com/index.php?u=Contact#nav",
+    "category": "contact"
+  },
+  {
+    "text": "L´UDB entretien des relations étroites scientifiques d´échange et de recherche, qui aboutissent chaque année à l´organisation ou à la participation de forums et de conférences internationaux. Les diplômes de l´UDB étant reconnus par les universités occidentales, beaucoup d´étudiants issus de l´UDB ont intégré de grandes universités et écoles en Europe et en Amérique du Nord. Aussi, la forte communauté d´étudiants turcs inscrits dans plusieurs UFR et parfaitement intégrés dans le système universitaire, social, scientifique \r\nproposés par l´UDB, témoigne de la dimension internationale prise par l'UDB. Par ailleurs le Professeur Sakhir THIAM Président de l´UDB a été membre du Comité d´experts de la Division pour l´Administration Publique et la Gestion du développement de l´ONU de 2002 à 2005, il est classé parmi les meilleurs mathématiciens africains de tous les temps par The Mathematics Department of The State University of New York at Buffalo . L´UDB, dans sa politique d´ouverture, continue de nouer des partenariats scientifiques pédagogiques culturelles d´échange, de recherche avec d´autres universités locales, régionales et internationales.",
+    "source": "https://udb-sn.com/index.php?u=International#nav",
+    "category": "general"
+  },
+  {
+    "text": "Contactez nous Phone: +221 33 825 36 11 Fax: +221 33 825 36 09",
+    "source": "https://udb-sn.com/index.php",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/#nav",
+    "category": "general"
+  },
+  {
+    "text": "Professeur Sakhir THIAM Président de l'U.D-B",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Les Unités de Formation et de Recherche (U.F.R) : l´UFR de Génie Juridique l´UFR de Génie Gestion Economique l´UFR de Sciences et Technologies l´UFR des Langues et Affaires Les Diplômes de l´UDB : L'UDB a adopté le format LMD en conformité avec le CAMES, les diplômes sont délivrés selon le système du CAMES: Le Diplôme de Licence sanctionne la fin des études de Licence. Le Diplôme de Master sanctionne la fin des études de spécialisation de 5ème année. Le Doctorat sanctionne 3 ans d´études doctorales. Les Enseigements Les enseignements comportent des cours, des travaux dirigés, des travaux pratiques, des projets,des stages et des ateliers d´imprégnation professionnelle. Ils sont regroupés en Unités d´Enseignement (UE) , chacune composée d´Eléments Constitutifs de l´Unité d´Enseignement (E.C.U.E) . A chaque UE est associé un poids en Crédits, et une compensation est réaliséeà l´intérieur de chaque U.E par décision d´un jury scientifique et par rapport aux notes obtenues, en tenant en compte les notes éliminatoires qui sont non compensables. Le corps professoral Il est constitué de professeurs titulaires des universités, de maîtres de conférence, de maîtres assistants, de docteurs, d´ingénieurs et de professionnels , tous inscrits sur une liste d´aptitude aux fonctions et objectifs visés par l´université.",
+    "source": "https://udb-sn.com/index.php?u=Formation#nav",
+    "category": "formation"
+  },
+  {
+    "text": "L´une des politiques majeures de l´UDB est de positionner l´étudiant au coeur du système universitaire, aussi bien du point de vue pédagogique, que du point de  vue administratif. En plus de ces 2 fondementaux, l´UDB a une forte culture sociale et culturelle, véhiculée depuis le sommet par le Professeur Sakhir THIAM en personne et transmise avec générosité aux étudiants. Différents Clubs culturels, sportifs, scientifiques composent l´univers associatif de l´université. Dans une symbiose optimum, chaque club propose individuellement ou en partenariat avec d´autres clubs des journées scientifiques, culturelles et sportives. Le soutien inconditionnel de l´administration,á travers des actes posés par le Professeur Sakhir THIAM, témoigne de la place accordée par l´université á la culture dans l´éducation et la formation scientifique.",
+    "source": "https://udb-sn.com/index.php?u=Vie-Etudiant#nav",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/index.php#panel-5",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "17 DEC Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise Intégration des nations 19 Novembre 2015 Diner de gala le soir",
+    "source": "https://udb-sn.com/index.php?u=Formation#nav",
+    "category": "formation"
+  },
+  {
+    "text": "Bibliothéque A la disposition des étudiants",
+    "source": "https://udb-sn.com/index.php#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "Première université privée du Sénégal, l´UDB est un établissement d´enseignement supérieur privé, laïque et apolitique jouissant de la personnalité juridique et d´une autonomie financière. Elle a été créée en 1995 par l'éminent Professeur Sakhir THIAM, agrégé de Mathématiques de l'Université de Paris, Docteur d'Etat ès Sciences Mathématiques et Docteur d'Etat en économie théorique des Universités Paris VI et Paris IX Dauphine, Homme des Arts et des Lettres.\r\nSoucieux de contribuer à l'épanouissement général de l´individu, à certains déblocages psychologiques, l´UDB intègre les éléments suivants : enseignement universitaire professionnalisé multidisciplinaire et exécuté selon trois sessions de formation (hiver, printemps, été). Implantée sur un site attrayant, l´environnement de l´UDB est vert avec un plus d´aménagement floral. L´Université Dakar Bourguiba présente tous les avantages liés à sa localisation dans l´arrondissement résidentiel de Grand Dakar, tout en étant insérée dans une zone où la moyenne industrie et les entreprises de service conservent toute leur place. La localisation géographique correspond à une zone stratégique à tout point de vue : un lieu d´implantation de plusieurs activités commerciales (banques, assurances, cabinets d´affaires, distribution pétrolière, services de télécommunication), un lieu de résidence à loyers accessibles pour les étudiants et un lieu bien desservie par les transports en commun réguliers.",
+    "source": "https://udb-sn.com/index.php?u=Presentation",
+    "category": "presentation"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/#panel-3",
+    "category": "general"
+  },
+  {
+    "text": "07 NOV Rentrée académique 2016-2017 07 Novembre 2016 Sous réserve de modification Cérémonie de la remise des diplômes 17 Novembre 2015 Promotion 2014-2015 Forum UDB-Entreprise 18 Novembre 2015 Panel d'entreprise",
+    "source": "https://udb-sn.com/index.php#panel-2",
+    "category": "general"
+  },
+  {
+    "text": "Live Chat Discussion entre étudiant et Alumni",
+    "source": "https://udb-sn.com/index.php#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Formation de Qualité Des enseignants de qualité",
+    "source": "https://udb-sn.com/#panel-1",
+    "category": "general"
+  },
+  {
+    "text": "Formation Des Unités de Formation et de Recherche.",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  },
+  {
+    "text": "Géolocalisation Cliquez ici pour nous trouver",
+    "source": "https://udb-sn.com/",
+    "category": "general"
+  }
 ]
