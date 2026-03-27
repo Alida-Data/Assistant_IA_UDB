@@ -1,0 +1,392 @@
+[2026-03-27T00:00:24.981+0000] {processor.py:161} INFO - Started process (PID=444) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:00:24.984+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:00:24.991+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:24.990+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:00:25.066+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:25.049+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:00:25.081+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:00:25.152+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.194 seconds
+[2026-03-27T00:00:56.846+0000] {processor.py:161} INFO - Started process (PID=454) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:00:56.848+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:00:56.853+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:56.852+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:00:56.897+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:56.886+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:00:56.902+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:00:56.947+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.111 seconds
+[2026-03-27T00:01:29.990+0000] {processor.py:161} INFO - Started process (PID=464) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:01:29.991+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:01:29.996+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:01:29.995+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:01:30.038+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:01:30.028+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:01:30.041+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:01:30.086+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.107 seconds
+[2026-03-27T00:02:02.523+0000] {processor.py:161} INFO - Started process (PID=474) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:02:02.541+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:02:02.551+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:02.550+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:02:02.614+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:02.601+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:02:02.618+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:02:02.682+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.182 seconds
+[2026-03-27T00:02:33.343+0000] {processor.py:161} INFO - Started process (PID=484) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:02:33.347+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:02:33.353+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:33.352+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:02:33.408+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:33.395+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:02:33.412+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:02:33.464+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.137 seconds
+[2026-03-27T00:03:05.825+0000] {processor.py:161} INFO - Started process (PID=494) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:03:05.826+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:03:05.828+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:05.828+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:03:05.853+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:05.847+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:03:05.858+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:03:05.896+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.079 seconds
+[2026-03-27T00:03:38.489+0000] {processor.py:161} INFO - Started process (PID=504) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:03:38.491+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:03:38.494+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:38.494+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:03:38.534+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:38.524+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:03:38.538+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:03:38.587+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.115 seconds
+[2026-03-27T00:04:12.018+0000] {processor.py:161} INFO - Started process (PID=514) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:04:12.020+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:04:12.023+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:12.022+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:04:12.077+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:12.066+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:04:12.082+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:04:12.119+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.110 seconds
+[2026-03-27T00:04:44.396+0000] {processor.py:161} INFO - Started process (PID=524) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:04:44.399+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:04:44.404+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:44.403+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:04:44.454+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:44.442+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:04:44.458+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:04:44.514+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.129 seconds
+[2026-03-27T00:05:16.734+0000] {processor.py:161} INFO - Started process (PID=534) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:05:16.735+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:05:16.738+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:16.738+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:05:16.768+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:16.760+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:05:16.771+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:05:16.819+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.098 seconds
+[2026-03-27T00:05:47.656+0000] {processor.py:161} INFO - Started process (PID=544) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:05:47.658+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:05:47.662+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:47.662+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:05:47.711+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:47.702+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:05:47.719+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:05:47.769+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.125 seconds
+[2026-03-27T00:06:21.032+0000] {processor.py:161} INFO - Started process (PID=554) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:06:21.034+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:06:21.038+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:21.037+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:06:21.073+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:21.066+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:06:21.076+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:06:21.114+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.091 seconds
+[2026-03-27T00:06:53.799+0000] {processor.py:161} INFO - Started process (PID=564) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:06:53.801+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:06:53.804+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:53.803+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:06:53.840+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:53.832+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:06:53.843+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:06:53.884+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.093 seconds
+[2026-03-27T00:07:26.295+0000] {processor.py:161} INFO - Started process (PID=574) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:07:26.297+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:07:26.310+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:26.309+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:07:26.423+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:26.407+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:07:26.427+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:07:26.475+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.197 seconds
+[2026-03-27T00:07:58.874+0000] {processor.py:161} INFO - Started process (PID=584) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:07:58.875+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:07:58.879+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:58.878+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:07:58.911+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:58.904+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:07:58.914+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:07:58.949+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.085 seconds
+[2026-03-27T00:08:31.360+0000] {processor.py:161} INFO - Started process (PID=594) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:08:31.361+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:08:31.366+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:08:31.365+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:08:31.405+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:08:31.395+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:08:31.408+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:08:31.467+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.117 seconds
+[2026-03-27T00:09:02.695+0000] {processor.py:161} INFO - Started process (PID=604) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:09:02.697+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:09:02.700+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:02.699+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:09:02.738+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:02.729+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:09:02.741+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:09:02.778+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.091 seconds
+[2026-03-27T00:09:35.115+0000] {processor.py:161} INFO - Started process (PID=614) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:09:35.117+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:09:35.119+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:35.119+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:09:35.154+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:35.148+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:09:35.157+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:09:35.198+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.091 seconds
+[2026-03-27T00:10:07.675+0000] {processor.py:161} INFO - Started process (PID=624) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:10:07.678+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:10:07.682+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:07.681+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:10:07.714+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:07.706+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:10:07.716+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:10:07.765+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.104 seconds
+[2026-03-27T00:10:41.071+0000] {processor.py:161} INFO - Started process (PID=634) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:10:41.072+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:10:41.075+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:41.074+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:10:41.112+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:41.103+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:10:41.115+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:10:41.156+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.091 seconds
+[2026-03-27T00:11:13.436+0000] {processor.py:161} INFO - Started process (PID=644) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:11:13.437+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:11:13.439+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:13.439+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:11:13.475+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:13.467+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:11:13.479+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:11:13.518+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.089 seconds
+[2026-03-27T00:11:45.971+0000] {processor.py:161} INFO - Started process (PID=654) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:11:45.973+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:11:45.977+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:45.976+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:11:46.020+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:46.009+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:11:46.025+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:11:46.064+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.102 seconds
+[2026-03-27T00:12:16.732+0000] {processor.py:161} INFO - Started process (PID=664) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:12:16.736+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:12:16.741+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:16.740+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:12:16.774+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:16.767+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:12:16.777+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:12:16.816+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.095 seconds
+[2026-03-27T00:12:48.222+0000] {processor.py:161} INFO - Started process (PID=674) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:12:48.225+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:12:48.230+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:48.229+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:12:48.277+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:48.269+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:12:48.279+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:12:48.328+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.123 seconds
+[2026-03-27T00:13:20.659+0000] {processor.py:161} INFO - Started process (PID=684) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:13:20.661+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:13:20.666+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:20.665+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:13:20.712+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:20.698+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:13:20.716+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:13:20.793+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.147 seconds
+[2026-03-27T00:13:53.174+0000] {processor.py:161} INFO - Started process (PID=694) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:13:53.178+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:13:53.186+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:53.185+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:13:53.277+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:53.256+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:13:53.294+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:13:53.369+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.216 seconds
+[2026-03-27T00:14:25.614+0000] {processor.py:161} INFO - Started process (PID=704) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:14:25.617+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:14:25.623+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:25.622+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:14:25.668+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:25.657+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:14:25.671+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:14:25.827+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.231 seconds
+[2026-03-27T00:14:58.496+0000] {processor.py:161} INFO - Started process (PID=714) to work on /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:14:58.498+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/scripts/embed_udb.py for tasks to queue
+[2026-03-27T00:14:58.502+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:58.501+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:14:58.549+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:58.538+0000] {dagbag.py:355} ERROR - Failed to import: /opt/airflow/dags/scripts/embed_udb.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 351, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/scripts/embed_udb.py", line 2, in <module>
+    from pgvector.psycopg2 import register_vector
+ModuleNotFoundError: No module named 'pgvector'
+[2026-03-27T00:14:58.554+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/scripts/embed_udb.py
+[2026-03-27T00:14:58.610+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/scripts/embed_udb.py took 0.130 seconds

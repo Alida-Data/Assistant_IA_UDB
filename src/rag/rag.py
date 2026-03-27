@@ -1,4 +1,6 @@
-rag_service.py : import requests
+
+
+import requests
 from services.ollama_service import OllamaService
 from services.vector_service import VectorService
 from config import Config

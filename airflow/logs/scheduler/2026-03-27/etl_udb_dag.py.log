@@ -1,0 +1,196 @@
+[2026-03-27T00:00:24.982+0000] {processor.py:161} INFO - Started process (PID=447) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:00:24.984+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:00:24.991+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:24.990+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:00:25.066+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:00:25.165+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:25.165+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:00:25.196+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:25.196+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:00:25.225+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.265 seconds
+[2026-03-27T00:00:56.859+0000] {processor.py:161} INFO - Started process (PID=457) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:00:56.861+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:00:56.867+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:56.866+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:00:56.914+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:00:56.974+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:56.974+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:00:57.013+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:00:57.013+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:00:57.055+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.211 seconds
+[2026-03-27T00:01:29.993+0000] {processor.py:161} INFO - Started process (PID=467) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:01:29.995+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:01:29.998+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:01:29.997+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:01:30.040+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:01:30.101+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:01:30.100+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:01:30.133+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:01:30.133+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:01:30.161+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.176 seconds
+[2026-03-27T00:02:02.552+0000] {processor.py:161} INFO - Started process (PID=477) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:02:02.554+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:02:02.562+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:02.560+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:02:02.633+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:02:02.707+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:02.707+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:02:02.783+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:02.783+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:02:02.844+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.326 seconds
+[2026-03-27T00:02:33.353+0000] {processor.py:161} INFO - Started process (PID=487) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:02:33.356+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:02:33.362+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:33.361+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:02:33.413+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:02:33.474+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:33.473+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:02:33.512+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:02:33.511+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:02:33.546+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.212 seconds
+[2026-03-27T00:03:05.831+0000] {processor.py:161} INFO - Started process (PID=497) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:03:05.832+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:03:05.836+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:05.835+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:03:05.868+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:03:05.920+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:05.920+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:03:06.038+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:06.037+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:03:06.143+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.319 seconds
+[2026-03-27T00:03:38.491+0000] {processor.py:161} INFO - Started process (PID=507) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:03:38.494+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:03:38.498+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:38.497+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:03:38.538+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:03:38.600+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:38.600+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:03:38.635+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:03:38.635+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:03:38.666+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.192 seconds
+[2026-03-27T00:04:12.024+0000] {processor.py:161} INFO - Started process (PID=517) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:04:12.026+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:04:12.029+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:12.028+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:04:12.070+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:04:12.126+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:12.126+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:04:12.162+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:12.162+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:04:12.204+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.188 seconds
+[2026-03-27T00:04:44.409+0000] {processor.py:161} INFO - Started process (PID=527) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:04:44.411+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:04:44.415+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:44.414+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:04:44.467+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:04:44.535+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:44.535+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:04:44.576+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:04:44.576+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:04:44.629+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.234 seconds
+[2026-03-27T00:05:16.753+0000] {processor.py:161} INFO - Started process (PID=537) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:05:16.755+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:05:16.758+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:16.758+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:05:16.794+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:05:16.850+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:16.850+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:05:16.900+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:16.899+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:05:17.002+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.258 seconds
+[2026-03-27T00:05:47.666+0000] {processor.py:161} INFO - Started process (PID=547) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:05:47.668+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:05:47.673+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:47.672+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:05:47.723+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:05:47.785+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:47.784+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:05:47.815+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:05:47.815+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:05:47.836+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.186 seconds
+[2026-03-27T00:06:21.038+0000] {processor.py:161} INFO - Started process (PID=557) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:06:21.040+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:06:21.044+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:21.043+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:06:21.079+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:06:21.119+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:21.119+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:06:21.146+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:21.146+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:06:21.172+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.142 seconds
+[2026-03-27T00:06:53.800+0000] {processor.py:161} INFO - Started process (PID=567) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:06:53.801+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:06:53.804+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:53.804+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:06:53.843+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:06:53.887+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:53.887+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:06:53.914+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:06:53.914+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:06:53.940+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.147 seconds
+[2026-03-27T00:07:26.337+0000] {processor.py:161} INFO - Started process (PID=577) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:07:26.350+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:07:26.356+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:26.355+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:07:26.440+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:07:26.508+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:26.507+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:07:26.556+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:26.556+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:07:26.590+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.285 seconds
+[2026-03-27T00:07:58.881+0000] {processor.py:161} INFO - Started process (PID=587) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:07:58.883+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:07:58.886+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:58.886+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:07:58.922+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:07:58.978+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:58.977+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:07:59.010+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:07:59.010+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:07:59.048+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.175 seconds
+[2026-03-27T00:08:31.370+0000] {processor.py:161} INFO - Started process (PID=597) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:08:31.372+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:08:31.375+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:08:31.375+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:08:31.419+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:08:31.490+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:08:31.490+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:08:31.532+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:08:31.532+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:08:31.572+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.214 seconds
+[2026-03-27T00:09:02.700+0000] {processor.py:161} INFO - Started process (PID=607) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:09:02.701+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:09:02.704+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:02.704+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:09:02.739+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:09:02.780+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:02.779+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:09:02.809+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:02.808+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:09:02.832+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.140 seconds
+[2026-03-27T00:09:35.123+0000] {processor.py:161} INFO - Started process (PID=617) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:09:35.125+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:09:35.127+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:35.127+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:09:35.161+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:09:35.205+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:35.205+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:09:35.237+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:09:35.237+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:09:35.272+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.157 seconds
+[2026-03-27T00:10:07.689+0000] {processor.py:161} INFO - Started process (PID=627) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:10:07.690+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:10:07.693+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:07.693+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:10:07.725+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:10:07.786+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:07.785+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:10:07.828+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:07.828+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:10:07.870+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.192 seconds
+[2026-03-27T00:10:41.078+0000] {processor.py:161} INFO - Started process (PID=637) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:10:41.079+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:10:41.082+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:41.082+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:10:41.116+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:10:41.162+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:41.162+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:10:41.189+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:10:41.189+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:10:41.213+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.143 seconds
+[2026-03-27T00:11:13.439+0000] {processor.py:161} INFO - Started process (PID=647) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:11:13.441+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:11:13.444+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:13.444+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:11:13.479+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:11:13.519+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:13.519+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:11:13.547+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:13.547+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:11:13.573+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.140 seconds
+[2026-03-27T00:11:45.974+0000] {processor.py:161} INFO - Started process (PID=657) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:11:45.976+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:11:45.980+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:45.979+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:11:46.025+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:11:46.078+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:46.077+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:11:46.107+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:11:46.107+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:11:46.137+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.172 seconds
+[2026-03-27T00:12:16.735+0000] {processor.py:161} INFO - Started process (PID=667) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:12:16.738+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:12:16.743+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:16.742+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:12:16.779+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:12:16.836+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:16.835+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:12:16.880+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:16.880+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:12:16.920+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.198 seconds
+[2026-03-27T00:12:48.227+0000] {processor.py:161} INFO - Started process (PID=677) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:12:48.229+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:12:48.234+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:48.233+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:12:48.286+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:12:48.346+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:48.346+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:12:48.374+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:12:48.374+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:12:48.401+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.189 seconds
+[2026-03-27T00:13:20.667+0000] {processor.py:161} INFO - Started process (PID=687) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:13:20.669+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:13:20.673+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:20.672+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:13:20.741+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:13:20.836+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:20.836+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:13:20.877+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:20.877+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:13:20.906+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.252 seconds
+[2026-03-27T00:13:53.192+0000] {processor.py:161} INFO - Started process (PID=697) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:13:53.196+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:13:53.205+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:53.204+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:13:53.301+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:13:53.390+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:53.389+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:13:53.427+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:13:53.426+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:13:53.461+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.292 seconds
+[2026-03-27T00:14:25.626+0000] {processor.py:161} INFO - Started process (PID=707) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:14:25.629+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:14:25.634+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:25.633+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:14:25.705+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:14:25.968+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:25.967+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:14:26.160+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:26.150+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:14:26.266+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.656 seconds
+[2026-03-27T00:14:58.503+0000] {processor.py:161} INFO - Started process (PID=717) to work on /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:14:58.506+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/etl_udb_dag.py for tasks to queue
+[2026-03-27T00:14:58.511+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:58.510+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:14:58.559+0000] {processor.py:840} INFO - DAG(s) 'udb_etl_pipeline' retrieved from /opt/airflow/dags/etl_udb_dag.py
+[2026-03-27T00:14:58.631+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:58.631+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-03-27T00:14:58.661+0000] {logging_mixin.py:188} INFO - [2026-03-27T00:14:58.660+0000] {dag.py:3947} INFO - Setting next_dagrun for udb_etl_pipeline to 2026-03-26 14:00:00+00:00, run_after=2026-03-27 14:00:00+00:00
+[2026-03-27T00:14:58.699+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/etl_udb_dag.py took 0.214 seconds
