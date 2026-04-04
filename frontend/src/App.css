@@ -1,0 +1,87 @@
+.main-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Style du site à gauche */
+.website-container {
+  flex: 3; /* Prend 75% de l'espace */
+  border-right: 2px solid #ddd;
+}
+
+.udb-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Style de l'assistant à droite */
+.sidebar-assistant {
+  flex: 1; /* Prend 25% de l'espace */
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f9fa;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+}
+
+.sidebar-header {
+  padding: 20px;
+  background-color: #004a99; /* Bleu UDB */
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.sidebar-logo {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.sidebar-chat-box {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.msg-bubble {
+  padding: 10px 15px;
+  border-radius: 15px;
+  max-width: 85%;
+  font-size: 0.9rem;
+}
+
+.ai .msg-bubble { background: white; border: 1px solid #ddd; align-self: flex-start; }
+.user .msg-bubble { background: #004a99; color: white; align-self: flex-end; }
+
+.sidebar-input-area {
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+  background: white;
+  border-top: 1px solid #ddd;
+}
+
+.sidebar-input-area input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.sidebar-input-area button {
+  background: #004a99;
+  color: white;
+  border: none;
+  padding: 0 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}

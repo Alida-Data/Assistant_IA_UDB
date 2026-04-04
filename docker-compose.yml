@@ -140,7 +140,7 @@
       - ollama_data:/root/.ollama
     restart: always
  
-  # ---------------------------
+ # ---------------------------
   # n8n automation
   # ---------------------------
   n8n:
@@ -153,6 +153,7 @@
       - NODE_ENV=production
       - GENERIC_TIMEZONE=Africa/Dakar
       - N8N_USER_MANAGEMENT_DISABLED=true
+      - N8N_CORS_ALLOWED_ORIGINS=http://localhost:5174  # AJOUTÉ ICI
       - DB_TYPE=postgresdb
       - DB_POSTGRESDB_HOST=postgres
       - DB_POSTGRESDB_PORT=5432
@@ -166,9 +167,10 @@
         condition: service_started
     volumes:
       - n8n_data:/home/node/.n8n
-      - ./data:/home/node/data  # CRITIQUE : Pour que n8n lise ton JSON à la racine
+      - ./data:/home/node/data
     restart: always
-  
+
+    
   # ---------------------------
   # Grafana
   # ---------------------------

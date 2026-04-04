@@ -1,38 +1,34 @@
-
-
-import requests
-from services.ollama_service import OllamaService
-from services.vector_service import VectorService
-from config import Config
- 
-class RAGService:
-    def __init__(self):
-        self.ollama = OllamaService()
-        self.vector_db = VectorService()
- 
-    def _embed(self, text: str) -> list:
+def _embed(self, text: str) -> list:
+    """
+    Génère un embedding de 384 dimensions via Ollama.
+    Utilise all-minilm pour correspondre à la table udb_embeddings.
+    """
+    try:
         response = requests.post(
             f"{Config.OLLAMA_URL}/api/embeddings",
             json={
-                "model": Config.MODEL_NAME,
+                "model": "all-minilm", # Modèle forcé pour la dimension 384
                 "prompt": text
-            }
+            },
+            timeout=10 # Évite que le script ne reste bloqué si Ollama est lent
         )
-        return response.json()["embedding"]
- 
-    def ask(self, question: str) -> str:
-        embedding = self._embed(question)
-        contexts = self.vector_db.search(embedding)
- 
-        context_text = "\n".join(contexts)
- 
-        prompt = f"""
-        Tu es un assistant expert.
-        Utilise le contexte suivant pour répondre.
- 
-        Contexte:
-        {context_text}
- 
-        Question:
-        {question}
-        """
+        
+        # Vérifie si la requête a réussi (lève une erreur si 400 ou 500)
+        response.raise_for_status() 
+        
+        data = response.json()
+        
+        if "embedding" in data:
+            return data["embedding"]
+        else:
+            print("Erreur : Le format de réponse d'Ollama est incorrect.")
+            return []
+
+    except requests.exceptions.RequestException as e:
+        # Capture les erreurs de connexion, timeout, ou mauvaises requêtes
+        print(f"Erreur de connexion Ollama : {e}")
+        return []
+    except Exception as e:
+        # Capture toute autre erreur imprévue
+        print(f"Erreur inattendue lors de l'embedding : {e}")
+        return []

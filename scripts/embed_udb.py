@@ -10,11 +10,11 @@ def generate_and_load_embeddings():
 
     # 2. Connexion à la base de données
     conn = psycopg2.connect(
-        host="localhost",
+        host="postgres",
         database="airflow",
         user="airflow",
         password="airflow",
-        port="5433"
+        port="5432"
     )
     register_vector(conn)
     cur = conn.cursor()
