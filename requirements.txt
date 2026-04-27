@@ -1,2 +1,3 @@
+flask
 pgvector
 sentence-transformers

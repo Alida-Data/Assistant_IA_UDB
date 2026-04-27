@@ -13,7 +13,7 @@ class UDBLoader:
             self.data_dir = Path("./data")
             
         self.raw_file = self.data_dir / "raw_udb.json"
-        self.clean_file = self.data_dir / "clean_udb.json"
+        self.clean_file = self.data_dir / "t"
         
         # Paramètres de connexion (Utilisation des variables Airflow par défaut)
         self.db_params = {
@@ -116,7 +116,7 @@ class UDBLoader:
         finally:
             if conn:
                 conn.close()
-                print("🔌 Connexion PostgreSQL fermée.")
+                print(" Connexion PostgreSQL fermée.")
 
 def run_load():
     loader = UDBLoader()

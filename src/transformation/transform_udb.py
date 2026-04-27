@@ -89,7 +89,7 @@ class UDBTransformer:
             with open(self.output_file, "w", encoding="utf-8") as f:
                 json.dump(clean_texts, f, ensure_ascii=False, indent=2)
 
-            print(f"✅ Nettoyage terminé : {len(clean_texts)} blocs sauvegardés dans {self.output_file}")
+            print(f" Nettoyage terminé : {len(clean_texts)} blocs sauvegardés dans {self.output_file}")
 
         except Exception as e:
             print(f" Erreur pendant la transformation : {e}")

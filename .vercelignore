@@ -1,0 +1,7 @@
+﻿venv/
+.venv/
+airflow/
+logs/
+__pycache__/
+.git/
+.vercel/

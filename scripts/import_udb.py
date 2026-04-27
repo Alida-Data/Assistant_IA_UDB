@@ -22,16 +22,26 @@ MODEL_NAME = "all-minilm"
 
 # --- DONNÉES À IMPORTER ---
 data_to_import = [
+    # 1. STRUCTURE ET FORMATION
     "Les Unites de Formation et de Recherche (U.F.R) de l'UDB sont : Genie Juridique, Genie Gestion Economique, Sciences et Technologies, et Langues et Affaires.",
     "L'UDB adopte le format LMD (CAMES). Diplomes : Licence, Master (specialisation 5eme annee), et Doctorat (3 ans d'etudes).",
-    "Enseignements a l'UDB : Cours, TD, TP, projets, stages et ateliers. Ils sont regroupes en Unites d'Enseignement (UE) composees d'ECUE.",
-    "Corps professoral de l'UDB : Professeurs titulaires, maitres de conference, docteurs, ingenieurs et professionnels inscrits sur liste d'aptitude.",
-    "Admission Licence 1 et 2 : Baccalaureat exige (Bac scientifique pour l'UFR Sciences et Technologies).",
-    "Admission Master 2 et Doctorat : Possible pour les etudiants ayant valide la Maitrise ou le Master, ou sur equivalence validee par jury scientifique.",
+    "ORGANISATION DES ÉTUDES : Les enseignements à l'UDB sont regroupés en Unités d'Enseignement (UE) composées d'ECUE. Ils incluent Cours, TD, TP, projets, stages et ateliers.",
+    
+    # 2. PERSONNEL
+    "CORPS PROFESSORAL : Il est composé de professeurs titulaires, maîtres de conférence, docteurs, ingénieurs et professionnels inscrits sur liste d'aptitude.",
+    "IDENTITÉ : Le Président Fondateur de l'UDB est le Professeur Sakhir THIAM, agrégé de Mathématiques.",
+    
+    # 3. ADMISSIONS
+    "ADMISSION LICENCE : Pour entrer en Licence 1 et 2, le Baccalauréat est exigé. Un Bac scientifique est obligatoire pour l'UFR Sciences et Technologies.",
+    "ADMISSION MASTER ET DOCTORAT : Possible pour les etudiants ayant valide la Maitrise ou le Master, ou sur equivalence validee par jury scientifique.",
+    
+    # 4. TARIFS 
     "Tarifs Licence (1, 2 et 3) : Inscription 40 000 F CFA, Scolarite 40 000 F CFA/mois pendant 9 mois.",
     "Tarifs Master I : Inscription 40 000 F CFA, Scolarite 50 000 F CFA/mois pendant 9 mois.",
     "Tarifs Master II : Inscription 100 000 F CFA, Scolarite 50 000 F CFA/mois pendant 9 mois.",
-    "Contact UDB Dakar : 12, Avenue Bourguiba, BP:15744 DAKAR-FANN. Tel: +221 33 825 36 11, Email: info@udb-sn.com."
+    
+    # 5. CONTACTS
+    "CONTACTS ET TÉLÉPHONE OFFICIEL : Le numéro de téléphone de l'UDB Dakar est le +221 33 825 36 11. Email : info@udb-sn.com. Adresse : 12, Avenue Bourguiba, BP:15744 DAKAR-FANN."
 ]
 
 def get_embedding(text):

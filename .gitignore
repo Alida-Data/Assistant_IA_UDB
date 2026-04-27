@@ -1,5 +1,8 @@
 venv/
-.env
-airflow/logs/
+.venv/
 __pycache__/
-*.log
+airflow/
+logs/
+.vercel/
+.vercel
+.env
